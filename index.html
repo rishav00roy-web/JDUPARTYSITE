@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janata Dal (United), Assam</title>
+<meta name="description" content="Janata Dal (United), Assam Pradesh. Development with justice for every person in Assam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0b7a3b;--green-dark:#075a2b;--green-light:#e8f4ec;--ink:#1b1f1c;--muted:#5b665e;--line:#d9e3dc;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans","Noto Sans Bengali","Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);line-height:1.65;background:var(--white)}
+a{color:var(--green)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--green-dark);color:#dff0e5;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.topbar a{color:#fff;text-decoration:none}
+header{border-bottom:4px solid var(--green);background:#fff;position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand svg{width:64px;height:28px;flex:none}
+.brand b{display:block;color:var(--green);font-size:1.1rem;line-height:1.2}
+.brand small{display:block;font-size:.95rem;font-weight:600}
+nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--green)}
+.langs{display:flex;border:1px solid var(--green);border-radius:20px;overflow:hidden;flex:none}
+.langs button{border:0;background:#fff;color:var(--green);padding:5px 12px;font-weight:600;cursor:pointer;font-family:inherit;font-size:.9rem}
+.langs button[aria-pressed="true"]{background:var(--green);color:#fff}
+.hero{background:linear-gradient(90deg,rgba(7,90,43,.92),rgba(11,122,59,.75)),url(assets/rally.jpg) center/cover;color:#fff;padding:80px 0}
+.hero h1{font-size:2.4rem;margin:0 0 12px;line-height:1.3}
+.hero p{font-size:1.15rem;max-width:640px;margin:0 0 24px}
+.btn{display:inline-block;background:#fff;color:var(--green-dark);padding:10px 22px;border-radius:4px;font-weight:700;text-decoration:none;margin:0 10px 8px 0}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+section{padding:64px 0}
+section.alt{background:var(--green-light)}
+h2{color:var(--green-dark);font-size:1.8rem;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 32px;max-width:720px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px}
+.card h3{margin:0 0 6px;color:var(--green);font-size:1.1rem}
+.card p{margin:0;color:var(--muted)}
+/* featured Assam leader */
+.feature{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:center;background:#fff;border:1px solid var(--line);border-top:6px solid var(--green);border-radius:8px;padding:28px}
+.feature .photo{width:100%;aspect-ratio:4/5;border-radius:6px;object-fit:cover;object-position:top;background:var(--green-light)}
+.feature .role{display:inline-block;background:var(--green);color:#fff;border-radius:3px;padding:2px 10px;font-size:.85rem;font-weight:700;margin-bottom:8px}
+.feature h3{font-size:1.8rem;margin:0 0 4px;color:var(--ink)}
+.feature .place{color:var(--muted);margin:0 0 14px}
+.feature blockquote{margin:0;border-left:4px solid var(--green);padding-left:14px;font-style:italic;color:var(--ink)}
+.national{display:flex;gap:16px;align-items:center;margin-top:24px}
+.national img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top}
+.national p{margin:0}
+.todo{background:#fff8e1;border:1px dashed #d4a72c;color:#7a5b00;padding:2px 6px;border-radius:3px;font-size:.85rem}
+.timeline{border-left:3px solid var(--green);padding-left:20px;margin:0}
+.timeline li{list-style:none;margin-bottom:16px}
+.timeline b{color:var(--green-dark)}
+.contact-box{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+form label{display:block;font-weight:600;margin:12px 0 4px}
+form input,form select,form textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;font-family:inherit;font-size:1rem}
+form button{margin-top:16px;background:var(--green);color:#fff;border:0;padding:12px 24px;border-radius:4px;font-weight:700;cursor:pointer;font-family:inherit}
+footer{background:var(--ink);color:#c9d3cc;padding:36px 0;font-size:.9rem}
+footer .wrap{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer a{color:#fff}
+footer h4{color:#fff;margin:0 0 8px}
+.social a{margin-right:12px}
+@media (max-width:820px){nav ul{display:none}.hero h1{font-size:1.8rem}.feature{grid-template-columns:1fr}.feature .photo{max-width:280px}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>📍 <span data-i="addrShort"></span></span>
+  <span>📞 <a href="tel:+919954799728">+91 99547 99728</a> · ✉ <a href="mailto:jduasom@gmail.com">jduasom@gmail.com</a></span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Janata Dal (United), Assam">
+    <svg viewBox="0 0 64 28" aria-hidden="true"><g fill="none" stroke="#1b1f1c" stroke-width="2.2" stroke-linejoin="round"><path d="M2 14h58"/><path d="M14 4 2 14l12 10"/><path d="M46 6l6 8-6 8M52 6l6 8-6 8M40 6l6 8-6 8"/></g></svg>
+    <span><b data-i="brand"></b><small data-i="brandSub"></small></span>
+  </a>
+  <nav><ul>
+    <li><a href="#leader" data-i="navLeader"></a></li>
+    <li><a href="#about" data-i="navAbout"></a></li>
+    <li><a href="#vision" data-i="navVision"></a></li>
+    <li><a href="#news" data-i="navNews"></a></li>
+    <li><a href="#contact" data-i="navContact"></a></li>
+  </ul></nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="en">English</button>
+    <button type="button" data-lang="hi">हिन्दी</button>
+    <button type="button" data-lang="as">অসমীয়া</button>
+  </div>
+</div></header>
+
+<main id="top">
+
+<div class="hero"><div class="wrap">
+  <h1 data-i="heroTitle"></h1>
+  <p data-i="heroText"></p>
+  <a class="btn" href="#join" data-i="btnJoin"></a>
+  <a class="btn ghost" href="#contact" data-i="btnContact"></a>
+</div></div>
+
+<!-- ============ ASSAM LEADER ============
+     To set the leader: put the photo at assets/assam-leader.jpg
+     and fill LEADER below in the script (name in each language, role, district). -->
+<section id="leader"><div class="wrap">
+  <h2 data-i="leaderHeading"></h2>
+  <p class="lead" data-i="leaderLead"></p>
+  <div class="feature">
+    <img class="photo" id="leaderPhoto" src="assets/assam-leader.jpg" alt="">
+    <div>
+      <span class="role" data-i="leaderRole"></span>
+      <h3 id="leaderName"></h3>
+      <p class="place" id="leaderPlace"></p>
+      <blockquote id="leaderQuote"></blockquote>
+      <div class="national">
+        <img src="assets/nitish-kumar.jpeg" alt="Shri Nitish Kumar">
+        <p><b data-i="nkName"></b><br><span data-i="nkRole"></span></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+  <h2 data-i="aboutHeading"></h2>
+  <p class="lead" data-i="aboutLead"></p>
+  <ul class="timeline">
+    <li><b>2003</b> — <span data-i="t2003"></span></li>
+    <li><b data-i="tGrowthH"></b> — <span data-i="tGrowth"></span></li>
+    <li><b data-i="tAssamH"></b> — <span data-i="tAssam"></span></li>
+  </ul>
+</div></section>
+
+<section id="vision"><div class="wrap">
+  <h2 data-i="visionHeading"></h2>
+  <p class="lead" data-i="visionLead"></p>
+  <div class="grid">
+    <div class="card"><h3 data-i="v1h"></h3><p data-i="v1"></p></div>
+    <div class="card"><h3 data-i="v2h"></h3><p data-i="v2"></p></div>
+    <div class="card"><h3 data-i="v3h"></h3><p data-i="v3"></p></div>
+    <div class="card"><h3 data-i="v4h"></h3><p data-i="v4"></p></div>
+  </div>
+</div></section>
+
+<section id="news" class="alt"><div class="wrap">
+  <h2 data-i="newsHeading"></h2>
+  <p class="lead"><span class="todo">No Assam news yet. Send press releases, event photos and dates to fill this section.</span></p>
+  <div class="grid"><div class="card"><h3>—</h3><p data-i="soon"></p></div></div>
+</div></section>
+
+<section id="join"><div class="wrap">
+  <h2 data-i="joinHeading"></h2>
+  <p class="lead" data-i="joinLead"></p>
+  <div class="contact-box">
+    <form id="joinForm">
+      <label for="n" data-i="fName"></label><input id="n" name="name" required>
+      <label for="p" data-i="fPhone"></label><input id="p" name="phone" type="tel" required>
+      <label for="d" data-i="fDistrict"></label><select id="d" name="district" required></select>
+      <label for="m" data-i="fMsg"></label><textarea id="m" name="message" rows="3"></textarea>
+      <button type="submit" data-i="fSend"></button>
+    </form>
+    <div class="card"><h3 data-i="howH"></h3><p data-i="how"></p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+  <h2 data-i="contactHeading"></h2>
+  <div class="contact-box">
+    <div class="card">
+      <h3 data-i="assamOffice"></h3>
+      <p data-i="addrFull"></p>
+      <p>📞 <a href="tel:+919954799728">+91 99547 99728</a><br>✉ <a href="mailto:jduasom@gmail.com">jduasom@gmail.com</a></p>
+    </div>
+    <div class="card">
+      <h3 data-i="centralOffice"></h3>
+      <p>7, Jantar Mantar Road, New Delhi 110001</p>
+      <p>📞 011-23368804 / 011-23368833<br>✉ <a href="mailto:jducentraloffice@gmail.com">jducentraloffice@gmail.com</a></p>
+    </div>
+    <iframe title="Map" style="border:0;width:100%;min-height:240px;border-radius:6px" loading="lazy"
+      src="https://www.google.com/maps?q=DC+Office+Tezpur+Sonitpur+Assam&output=embed"></iframe>
+  </div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <div><h4 data-i="brand"></h4><p data-i="addrShort"></p></div>
+  <div><h4 data-i="follow"></h4>
+    <p class="social"><a href="https://www.facebook.com/jduonline">Facebook</a><a href="https://twitter.com/Jduonline">X</a><a href="https://www.instagram.com/jdu.online/">Instagram</a><a href="https://www.youtube.com/@jdu.online">YouTube</a></p></div>
+  <div><h4 data-i="national"></h4><p><a href="https://jdu.org.in/">jdu.org.in</a></p><p>© 2026 JD(U) Assam</p></div>
+</div></footer>
+
+<script>
+/* ===== EDIT HERE: Assam leader ===== */
+const LEADER = {
+  name:  { en: "[Leader's name]", hi: "[नेता का नाम]", as: "[নেতাৰ নাম]" },
+  place: { en: "Assam Pradesh",   hi: "असम प्रदेश",   as: "অসম প্ৰদেশ" },
+  quote: { en: "Development with justice for every village and town of Assam.",
+           hi: "असम के हर गाँव और शहर के लिए न्याय के साथ विकास।",
+           as: "অসমৰ প্ৰতিখন গাঁও আৰু নগৰৰ বাবে ন্যায়ৰ সৈতে উন্নয়ন।" }
+};
+
+const T = {
+en:{brand:"JANATA DAL (United), ASSAM",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
+navLeader:"Our Leader",navAbout:"About",navVision:"Vision",navNews:"News",navContact:"Contact",
+heroTitle:"Development with Justice, for every person in Assam",heroText:"Janata Dal (United) stands for social justice, secularism and inclusive growth. The Assam Pradesh unit carries that commitment to every district of the state.",
+btnJoin:"Join the party",btnContact:"Contact us",
+leaderHeading:"Our leader in Assam",leaderLead:"Leading JD(U)'s work across Assam.",leaderRole:"State President, JD(U) Assam",
+nkName:"Shri Nitish Kumar",nkRole:"National President, Janata Dal (United)",
+aboutHeading:"About JD(U)",aboutLead:"Janata Dal (United) was founded on 30 October 2003 on the principles of development with social justice and secularism. As a carrier of socialist thought, the party works for the upliftment of the last person in society.",
+t2003:"Formed by the merger of Janata Dal, Lok Shakti and the Samata Party. Janata Dal's arrow symbol and the Samata Party's green and white flag together became JD(U)'s identity.",
+tGrowthH:"Growth",tGrowth:"The people of Bihar, Jharkhand, Manipur, Nagaland and Arunachal Pradesh have placed their trust in JD(U). The party is recognised as a state party in Bihar, Arunachal Pradesh and Manipur.",
+tAssamH:"Assam",tAssam:"The Assam Pradesh unit works from its office in Tezpur, Sonitpur.",
+visionHeading:"Our vision for Assam",visionLead:"The principles JD(U) has put into practice, applied to Assam's needs.",
+v1h:"Social justice",v1:"Bringing backward, extremely backward, Dalit and poor families of every community into the mainstream of development.",
+v2h:"Women's empowerment",v2:"Reservation for women, self-help groups and girls' education, following the model JD(U) built in Bihar.",
+v3h:"Good governance",v3:"Clean, accountable administration that delivers electricity, tap water and roads to every home.",
+v4h:"Secularism and harmony",v4:"Progress and goodwill for all of Assam's communities together.",
+newsHeading:"News and press releases",soon:"Coming soon.",
+joinHeading:"Join JD(U) Assam",joinLead:"Become a member and help carry development with justice to your district.",
+fName:"Full name",fPhone:"Mobile number",fDistrict:"District",fMsg:"Message (optional)",fSend:"Send via email",
+howH:"How it works",how:"The form opens your email app with your details addressed to the Assam office. You can also call or visit the office directly.",
+contactHeading:"Contact",assamOffice:"Assam Pradesh office",centralOffice:"Central office",
+addrFull:"Gonesh Ghat, Near DC Office, Tezpur, Dist. Sonitpur 784001, Assam",follow:"Follow JD(U)",national:"National website"},
+
+hi:{brand:"जनता दल (यूनाइटेड), असम",brandSub:"असम प्रदेश",addrShort:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, शोणितपुर 784001",
+navLeader:"हमारे नेता",navAbout:"परिचय",navVision:"विज़न",navNews:"समाचार",navContact:"संपर्क",
+heroTitle:"न्याय के साथ विकास, असम के हर व्यक्ति के लिए",heroText:"जनता दल (यूनाइटेड) सामाजिक न्याय, धर्मनिरपेक्षता और समावेशी विकास के लिए प्रतिबद्ध है। असम प्रदेश इकाई इस संकल्प को राज्य के हर ज़िले तक ले जा रही है।",
+btnJoin:"पार्टी से जुड़ें",btnContact:"संपर्क करें",
+leaderHeading:"असम में हमारे नेता",leaderLead:"पूरे असम में जदयू के कार्य का नेतृत्व।",leaderRole:"प्रदेश अध्यक्ष, जदयू असम",
+nkName:"श्री नीतीश कुमार",nkRole:"राष्ट्रीय अध्यक्ष, जनता दल (यूनाइटेड)",
+aboutHeading:"जदयू का परिचय",aboutLead:"सामाजिक न्याय के साथ विकास और धर्मनिरपेक्षता के सिद्धांत को लेकर जनता दल (यूनाइटेड) की स्थापना 30 अक्टूबर 2003 को हुई। समाजवादी विचारधारा के वाहक के रूप में पार्टी समाज के अंतिम व्यक्ति के उत्थान के लिए काम करती है।",
+t2003:"जनता दल, लोक शक्ति और समता पार्टी के विलय से गठन। जनता दल का तीर चिह्न और समता पार्टी का हरा-सफ़ेद झंडा मिलकर जदयू की पहचान बने।",
+tGrowthH:"विस्तार",tGrowth:"बिहार, झारखंड, मणिपुर, नागालैंड और अरुणाचल प्रदेश की जनता ने जदयू पर भरोसा जताया है। पार्टी बिहार, अरुणाचल प्रदेश और मणिपुर में राज्यस्तरीय पार्टी के रूप में मान्यता प्राप्त है।",
+tAssamH:"असम",tAssam:"असम प्रदेश इकाई शोणितपुर के तेजपुर स्थित कार्यालय से कार्य करती है।",
+visionHeading:"असम के लिए हमारा विज़न",visionLead:"जदयू द्वारा लागू किए गए सिद्धांत, असम की ज़रूरतों के अनुसार।",
+v1h:"सामाजिक न्याय",v1:"पिछड़े, अति पिछड़े, दलित और हर समुदाय के गरीब परिवारों को विकास की मुख्यधारा से जोड़ना।",
+v2h:"महिला सशक्तिकरण",v2:"बिहार में जदयू द्वारा बनाए गए मॉडल पर महिलाओं को आरक्षण, स्वयं सहायता समूह और बालिका शिक्षा।",
+v3h:"सुशासन",v3:"स्वच्छ और जवाबदेह प्रशासन, जो हर घर तक बिजली, नल का जल और सड़क पहुँचाए।",
+v4h:"धर्मनिरपेक्षता और सद्भाव",v4:"असम के सभी समुदायों की साथ मिलकर प्रगति और सद्भावना।",
+newsHeading:"समाचार और प्रेस विज्ञप्ति",soon:"जल्द आ रहा है।",
+joinHeading:"जदयू असम से जुड़ें",joinLead:"सदस्य बनें और अपने ज़िले तक न्याय के साथ विकास पहुँचाने में मदद करें।",
+fName:"पूरा नाम",fPhone:"मोबाइल नंबर",fDistrict:"ज़िला",fMsg:"संदेश (वैकल्पिक)",fSend:"ईमेल से भेजें",
+howH:"यह कैसे काम करता है",how:"फ़ॉर्म आपके विवरण के साथ असम कार्यालय के लिए आपका ईमेल ऐप खोलता है। आप सीधे कार्यालय में फ़ोन कर सकते हैं या आ सकते हैं।",
+contactHeading:"संपर्क",assamOffice:"असम प्रदेश कार्यालय",centralOffice:"केंद्रीय कार्यालय",
+addrFull:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, ज़िला शोणितपुर 784001, असम",follow:"जदयू को फ़ॉलो करें",national:"राष्ट्रीय वेबसाइट"},
+
+as:{brand:"জনতা দল (সংযুক্ত), অসম",brandSub:"অসম প্ৰদেশ",addrShort:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, শোণিতপুৰ ৭৮৪০০১",
+navLeader:"আমাৰ নেতা",navAbout:"আমাৰ বিষয়ে",navVision:"লক্ষ্য",navNews:"বাতৰি",navContact:"যোগাযোগ",
+heroTitle:"ন্যায়ৰ সৈতে উন্নয়ন, অসমৰ প্ৰতিজন লোকৰ বাবে",heroText:"জনতা দল (সংযুক্ত) সামাজিক ন্যায়, ধৰ্মনিৰপেক্ষতা আৰু সৰ্বাংগীণ উন্নয়নৰ বাবে থিয় দিয়ে। অসম প্ৰদেশ শাখাই এই প্ৰতিশ্ৰুতি ৰাজ্যৰ প্ৰতিখন জিলালৈ লৈ যায়।",
+btnJoin:"দলত যোগদান কৰক",btnContact:"যোগাযোগ কৰক",
+leaderHeading:"অসমত আমাৰ নেতা",leaderLead:"সমগ্ৰ অসমত জনতা দল (সংযুক্ত)ৰ কামৰ নেতৃত্ব।",leaderRole:"প্ৰদেশ সভাপতি, জনতা দল (সংযুক্ত) অসম",
+nkName:"শ্ৰী নীতীশ কুমাৰ",nkRole:"ৰাষ্ট্ৰীয় সভাপতি, জনতা দল (সংযুক্ত)",
+aboutHeading:"জনতা দল (সংযুক্ত)ৰ বিষয়ে",aboutLead:"সামাজিক ন্যায়ৰ সৈতে উন্নয়ন আৰু ধৰ্মনিৰপেক্ষতাৰ নীতিৰে ২০০৩ চনৰ ৩০ অক্টোবৰত জনতা দল (সংযুক্ত) প্ৰতিষ্ঠা হয়। সমাজবাদী চিন্তাধাৰাৰ বাহক হিচাপে দলটোৱে সমাজৰ শেষ ব্যক্তিজনৰ উন্নতিৰ বাবে কাম কৰে।",
+t2003:"জনতা দল, লোক শক্তি আৰু সমতা পাৰ্টিৰ একত্ৰীকৰণত গঠন। জনতা দলৰ কাঁড় চিহ্ন আৰু সমতা পাৰ্টিৰ সেউজীয়া-বগা পতাকা মিলি দলটোৰ পৰিচয় হ'ল।",
+tGrowthH:"বিস্তাৰ",tGrowth:"বিহাৰ, ঝাৰখণ্ড, মণিপুৰ, নাগালেণ্ড আৰু অৰুণাচল প্ৰদেশৰ জনসাধাৰণে দলটোৰ ওপৰত আস্থা প্ৰকাশ কৰিছে। বিহাৰ, অৰুণাচল প্ৰদেশ আৰু মণিপুৰত দলটো ৰাজ্যিক দল হিচাপে স্বীকৃত।",
+tAssamH:"অসম",tAssam:"অসম প্ৰদেশ শাখাই শোণিতপুৰৰ তেজপুৰত থকা কাৰ্যালয়ৰ পৰা কাম কৰে।",
+visionHeading:"অসমৰ বাবে আমাৰ লক্ষ্য",visionLead:"দলটোৱে কাৰ্যকৰী কৰা নীতিসমূহ, অসমৰ প্ৰয়োজন অনুসৰি।",
+v1h:"সামাজিক ন্যায়",v1:"পিছপৰা, অতি পিছপৰা, দলিত আৰু সকলো সম্প্ৰদায়ৰ দুখীয়া পৰিয়ালক উন্নয়নৰ মূলসুঁতিলৈ অনা।",
+v2h:"নাৰী সৱলীকৰণ",v2:"বিহাৰত গঢ়ি তোলা আৰ্হিত নাৰীৰ বাবে সংৰক্ষণ, আত্মসহায়ক গোট আৰু ছোৱালীৰ শিক্ষা।",
+v3h:"সুশাসন",v3:"প্ৰতিটো ঘৰলৈ বিদ্যুৎ, নলৰ পানী আৰু পথ পোৱাকৈ স্বচ্ছ আৰু দায়বদ্ধ প্ৰশাসন।",
+v4h:"ধৰ্মনিৰপেক্ষতা আৰু সম্প্ৰীতি",v4:"অসমৰ সকলো জনগোষ্ঠীৰ একেলগে প্ৰগতি আৰু সদ্ভাৱ।",
+newsHeading:"বাতৰি আৰু প্ৰেছ বিজ্ঞপ্তি",soon:"সোনকালে আহিব।",
+joinHeading:"জনতা দল (সংযুক্ত) অসমত যোগদান কৰক",joinLead:"সদস্য হওক আৰু আপোনাৰ জিলালৈ ন্যায়ৰ সৈতে উন্নয়ন লৈ যোৱাত সহায় কৰক।",
+fName:"সম্পূৰ্ণ নাম",fPhone:"মোবাইল নম্বৰ",fDistrict:"জিলা",fMsg:"বাৰ্তা (ঐচ্ছিক)",fSend:"ইমেইলেৰে পঠিয়াওক",
+howH:"কেনেকৈ কাম কৰে",how:"ফৰ্মখনে আপোনাৰ বিৱৰণসহ অসম কাৰ্যালয়লৈ ইমেইল এপ খোলে। আপুনি পোনপটীয়াকৈ ফোন কৰিব বা কাৰ্যালয়লৈ আহিব পাৰে।",
+contactHeading:"যোগাযোগ",assamOffice:"অসম প্ৰদেশ কাৰ্যালয়",centralOffice:"কেন্দ্ৰীয় কাৰ্যালয়",
+addrFull:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, জিলা শোণিতপুৰ ৭৮৪০০১, অসম",follow:"অনুসৰণ কৰক",national:"ৰাষ্ট্ৰীয় ৱেবছাইট"}
+};
+
+const districts=["Bajali","Baksa","Barpeta","Biswanath","Bongaigaon","Cachar","Charaideo","Chirang","Darrang","Dhemaji","Dhubri","Dibrugarh","Dima Hasao","Goalpara","Golaghat","Hailakandi","Hojai","Jorhat","Kamrup","Kamrup Metropolitan","Karbi Anglong","Kokrajhar","Lakhimpur","Majuli","Morigaon","Nagaon","Nalbari","Sivasagar","Sonitpur","South Salmara-Mankachar","Sribhumi (Karimganj)","Tamulpur","Tinsukia","Udalguri","West Karbi Anglong"];
+document.getElementById("d").innerHTML='<option value="">—</option>'+districts.map(d=>`<option>${d}</option>`).join("");
+
+const photo=document.getElementById("leaderPhoto");
+const usePlaceholder=()=>{photo.onerror=null;photo.src="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><rect width="400" height="500" fill="#e8f4ec"/><circle cx="200" cy="190" r="80" fill="#b9d9c4"/><rect x="90" y="300" width="220" height="140" rx="70" fill="#b9d9c4"/><text x="200" y="480" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#075a2b">Leader photo</text></svg>');};
+photo.onerror=usePlaceholder; if(photo.complete && !photo.naturalWidth) usePlaceholder();
+
+function setLang(l){
+  if(!T[l]) l="en";
+  document.documentElement.lang=l;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=T[l][el.dataset.i]; if(v!==undefined) el.textContent=v;});
+  document.getElementById("leaderName").textContent=LEADER.name[l];
+  document.getElementById("leaderPlace").textContent=LEADER.place[l];
+  document.getElementById("leaderQuote").textContent="“"+LEADER.quote[l]+"”";
+  photo.alt=LEADER.name[l];
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+  try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+let saved="en"; try{saved=localStorage.getItem("lang")||"en"}catch(e){}
+setLang(saved);
+
+document.getElementById("joinForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+  const body=`Name: ${f.get("name")}\nMobile: ${f.get("phone")}\nDistrict: ${f.get("district")}\n\n${f.get("message")}`;
+  location.href="mailto:jduasom@gmail.com?subject="+encodeURIComponent("Membership request – "+f.get("district"))+"&body="+encodeURIComponent(body);};
+</script>
+</body>
+</html>
