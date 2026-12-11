@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Janata Dal (United), Assam</title>
 <meta name="description" content="Janata Dal (United), Assam Pradesh. Development with justice for every person in Assam.">
+<meta name="theme-color" content="#0b7a3b">
+<link rel="canonical" href="https://jdu-one.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Janata Dal (United), Assam">
+<meta property="og:url" content="https://jdu-one.vercel.app/">
+<meta property="og:title" content="Janata Dal (United), Assam">
+<meta property="og:description" content="Janata Dal (United), Assam Pradesh. Development with justice for every person in Assam.">
+<meta property="og:image" content="https://jdu-one.vercel.app/assets/hero-crowd-1200.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="707">
+<meta property="og:image:alt" content="A crowd at a JD(U) gathering">
+<meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="as_IN">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/hero-crowd-1200.jpg" media="(min-width:821px)">
@@ -21,7 +36,9 @@
   --ease:cubic-bezier(.22,1,.36,1)
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+section[id]{scroll-margin-top:88px}
 body{margin:0;font-family:"Noto Sans","Noto Sans Bengali","Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);line-height:1.65;background:var(--bg)}
 a{color:var(--green);transition:color .15s var(--ease)}
 a:hover{color:var(--green-dark)}
@@ -30,7 +47,7 @@ a:hover{color:var(--green-dark)}
 .ico{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
 header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:10}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:var(--ink)}
 .brand:hover{color:var(--ink)}
 .brand .mark{height:44px;width:auto;flex:none}
 .brand b{display:block;color:var(--ink);font-size:1.05rem;font-weight:600;line-height:1.25}
@@ -38,7 +55,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--ink-2);font-weight:500;font-size:.95rem}
 nav a:hover{color:var(--green)}
-.langs{display:flex;gap:4px;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-control);flex:none}
+.langs{order:1;display:flex;gap:4px;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-control);flex:none}
 .langs button{border:0;background:transparent;color:var(--ink-2);padding:4px 12px;border-radius:4px;font-weight:500;cursor:pointer;font-family:inherit;font-size:.875rem;transition:background-color .15s var(--ease),color .15s var(--ease)}
 .langs button:hover{color:var(--ink)}
 .langs button[aria-pressed="true"]{background:var(--green);color:#fff}
@@ -59,7 +76,7 @@ h2{color:var(--ink);font-size:1.75rem;font-weight:600;line-height:1.25;margin:0 
 .card p+p{margin-top:12px}
 /* featured Assam leader */
 .feature{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r-panel);padding:32px;box-shadow:0 8px 24px rgba(0,0,0,.05)}
-.feature .photo{width:100%;aspect-ratio:4/5;border-radius:var(--r-control);object-fit:cover;object-position:top;background:var(--surface)}
+.feature .photo{width:100%;height:auto;aspect-ratio:4/5;border-radius:var(--r-control);object-fit:cover;object-position:top;background:var(--surface)}
 .feature .role{display:block;color:var(--green);font-size:.9rem;font-weight:500;margin-bottom:4px}
 .feature h3{font-size:2rem;font-weight:600;line-height:1.2;margin:0 0 4px;color:var(--ink)}
 .feature .place{color:var(--muted);margin:0 0 24px}
@@ -82,6 +99,8 @@ h2{color:var(--ink);font-size:1.75rem;font-weight:600;line-height:1.25;margin:0 
 .lines{list-style:none;margin:12px 0 0;padding:0}
 .lines li{display:flex;gap:8px;align-items:center;color:var(--ink-2);margin-top:4px}
 .lines .ico{color:var(--muted)}
+.lines a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.lines li{margin-top:0}
 form label{display:block;font-weight:500;font-size:.95rem;margin:16px 0 4px}
 form label:first-child{margin-top:0}
 form input,form select,form textarea{width:100%;padding:8px 12px;min-height:44px;border:1px solid rgba(27,31,28,.2);border-radius:var(--r-control);font-family:inherit;font-size:1rem;background:#fff;color:var(--ink);transition:border-color .15s var(--ease)}
@@ -96,11 +115,67 @@ footer a{color:#fff}
 footer a:hover{color:#fff}
 footer h4{color:#fff;font-weight:600;margin:0 0 8px}
 footer p{margin:0 0 8px}
-.social{display:flex;flex-wrap:wrap;gap:16px}
+.social{display:flex;flex-wrap:wrap;gap:0 20px}
+.social a,footer p a{display:inline-flex;align-items:center;min-height:44px}
 /* skip link: hidden until focused by keyboard */
 .skip{position:absolute;left:16px;top:-48px;z-index:20;background:var(--green);color:#fff;padding:8px 16px;border-radius:var(--r-control);font-weight:500;text-decoration:none;transition:top .15s var(--ease)}
 .skip:focus{top:12px;color:#fff}
-.langs button{min-height:32px}
+.langs button{min-height:44px}
+/* mobile menu */
+.menu-btn{order:2;display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r-control);background:#fff;color:var(--ink);font:inherit;font-weight:500;font-size:.95rem;cursor:pointer}
+.menu-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.menu-btn[aria-expanded="true"] .bars{display:none}
+.menu-btn:not([aria-expanded="true"]) .x{display:none}
+/* JD(U) in numbers */
+.stats{display:grid;gap:16px;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:24px;display:flex;flex-direction:column}
+.stat.lead-stat{grid-row:span 2;background:var(--green-dark);border-color:var(--green-dark);color:#fff}
+.stat.wide{grid-column:span 2}
+.stat .k{font-size:.95rem;font-weight:500;color:var(--ink-2);margin:0}
+.stat .n{font-size:3rem;font-weight:600;line-height:1.1;letter-spacing:-.02em;color:var(--green);margin:8px 0 4px;font-variant-numeric:tabular-nums}
+.stat .n small{font-size:1.1rem;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:6px}
+.stat .d{margin:0;color:var(--ink-2);font-size:.95rem;line-height:1.55}
+.stat .src{margin-top:auto;padding-top:16px;font-size:.8rem;line-height:1.45;color:var(--muted)}
+.stat .src a{color:inherit}
+.stat.lead-stat .k,.stat.lead-stat .d{color:rgba(255,255,255,.86)}
+.stat.lead-stat .n{color:#fff;font-size:4rem}
+.stat.lead-stat .n small{color:rgba(255,255,255,.75)}
+.stat.lead-stat .src{color:rgba(255,255,255,.72)}
+.seats{display:grid;grid-template-columns:repeat(27,1fr);gap:3px;margin:20px 0 4px;max-width:330px}
+.seats i{aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.18)}
+.seats i.on{background:#fff}
+.people{list-style:none;margin:8px 0 0;padding:0}
+.people li{color:var(--ink-2);font-size:.95rem;line-height:1.5;margin-top:6px}
+.people b{color:var(--ink);font-weight:600;display:block}
+/* MLA list */
+.mla-tools{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin:0 0 20px}
+.mla-tools label{display:block;font-weight:500;font-size:.95rem;margin:0 0 4px}
+.mla-tools input{width:min(360px,100%);padding:8px 12px;min-height:44px;border:1px solid rgba(27,31,28,.2);border-radius:var(--r-control);font:inherit;font-size:1rem;background:#fff;color:var(--ink)}
+.mla-tools input:focus{outline:2px solid var(--green);outline-offset:0;border-color:var(--green)}
+.mla-count{margin:0;color:var(--muted);font-size:.9rem}
+.mlas{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.mlas li{background:#fff;border:1px solid var(--line);border-radius:var(--r-control);padding:12px 16px}
+.mlas b{display:block;font-weight:600;color:var(--ink);line-height:1.35}
+.mlas span{display:block;color:var(--muted);font-size:.875rem;line-height:1.45;margin-top:2px}
+.mlas.short li:nth-child(n+13){display:none}
+.more{margin-top:16px;min-height:44px;padding:0 18px;border:1px solid var(--green);border-radius:var(--r-control);background:#fff;color:var(--green);font:inherit;font-weight:600;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.more:hover{background:var(--green);color:#fff}
+.mla-src{margin:20px 0 0;font-size:.85rem;color:var(--muted)}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:20px 0 0;font-weight:400;font-size:.9rem;line-height:1.5;color:var(--ink-2)}
+form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--green)}
+.privacy{margin:8px 0 0;font-size:.85rem;line-height:1.5;color:var(--muted)}
+.feature .photo.placeholder{object-fit:contain;object-position:center;padding:22%;background:var(--surface)}
+@media (max-width:1080px){
+  .menu-btn{display:inline-flex}
+  header .wrap{flex-wrap:wrap}
+  nav{order:3;width:100%}
+  nav ul{display:none;flex-direction:column;gap:0;padding:8px 0 4px;border-top:1px solid var(--line);margin-top:8px}
+  nav.open ul{display:flex}
+  nav a{display:flex;align-items:center;min-height:44px;font-size:1rem}
+  .brand{margin-right:auto}
+}
+@media (max-width:900px){.stats{grid-template-columns:1fr 1fr}.stat.lead-stat{grid-row:auto;grid-column:span 2}.stat.wide{grid-column:span 2}}
+@media (max-width:560px){.stats{grid-template-columns:1fr}.stat.lead-stat,.stat.wide{grid-column:auto}.stat.lead-stat .n{font-size:3.25rem}}
 /* reveal on scroll, only when JS runs and motion is allowed */
 .js .reveal{opacity:0;transform:translateY(8px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
 .js .reveal.in{opacity:1;transform:none}
@@ -108,8 +183,28 @@ footer p{margin:0 0 8px}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
-@media (max-width:820px){nav ul{display:none}.hero{--shade:linear-gradient(180deg,rgba(7,40,22,.55) 0%,rgba(7,40,22,.85) 55%,rgba(7,40,22,.95) 100%);background-image:var(--shade),url(assets/hero-crowd-768.jpg);background-position:55% 20%;padding:160px 0 48px;min-height:0}.hero h1{font-size:2rem}section{padding:64px 0}.feature{grid-template-columns:1fr;padding:24px;gap:24px}.feature .photo{max-width:280px}.feature h3{font-size:1.6rem}}
-@media (max-width:480px){.wrap{padding:0 16px}.brand .mark{display:none}.langs button{padding:4px 8px}}
+@media (max-width:820px){.hero{--shade:linear-gradient(180deg,rgba(7,40,22,.55) 0%,rgba(7,40,22,.85) 55%,rgba(7,40,22,.95) 100%);background-image:var(--shade),url(assets/hero-crowd-768.jpg);background-position:55% 20%;padding:160px 0 48px;min-height:0}.hero h1{font-size:2rem}section{padding:64px 0}.feature{grid-template-columns:200px 1fr;padding:24px;gap:28px}.feature h3{font-size:1.6rem}}
+@media (max-width:600px){
+  .feature{grid-template-columns:1fr;gap:20px}
+  .feature .photo{max-width:240px}
+  .feature .photo.placeholder{max-width:none;aspect-ratio:16/9;padding:7% 26%}
+  .feature blockquote{font-size:1.05rem}
+}
+@media (max-width:560px){
+  header .wrap{padding-top:8px;padding-bottom:8px;gap:8px 12px}
+  .menu-btn{order:1}
+  .langs{order:2;width:100%;padding:2px}
+  .langs button{flex:1 1 0;padding:4px 6px}
+  nav{order:3}
+  nav ul{margin-top:0}
+  section[id]{scroll-margin-top:124px}
+  .mla-tools input{width:100%}
+  .mla-tools>div{flex:1 1 100%}
+  form button,.more{width:100%}
+  .mlas{gap:6px}
+  .mlas li{padding:10px 14px}
+}
+@media (max-width:480px){.wrap{padding:0 16px}.brand .mark{display:none}.brand small{display:none}.menu-btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.menu-btn{padding:0 12px}.hero{padding:120px 0 40px}.hero h1{font-size:1.875rem;line-height:1.2}section{padding:56px 0}.stat{padding:20px}}
 </style>
 </head>
 <body>
@@ -125,11 +220,14 @@ footer p{margin:0 0 8px}
     <img class="mark" src="assets/jdu-logo.png" alt="" width="80" height="44">
     <span><b data-i="brand"></b><small data-i="brandSub"></small></span>
   </a>
-  <nav><ul>
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="siteNav"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6 6 18"/></svg><span class="lbl" data-i="menu"></span></button>
+  <nav id="siteNav" aria-label="Main"><ul>
     <li><a href="#leader" data-i="navLeader"></a></li>
     <li><a href="#about" data-i="navAbout"></a></li>
+    <li><a href="#numbers" data-i="navNumbers"></a></li>
     <li><a href="#vision" data-i="navVision"></a></li>
     <li><a href="#news" data-i="navNews"></a></li>
+    <li><a href="#join" data-i="navJoin"></a></li>
     <li><a href="#contact" data-i="navContact"></a></li>
   </ul></nav>
   <div class="langs" role="group" aria-label="Language">
@@ -151,7 +249,8 @@ footer p{margin:0 0 8px}
 
 <!-- ============ ASSAM LEADER ============
      To set the leader: put the photo at assets/assam-leader.jpg
-     and fill LEADER below in the script (name in each language, role, district). -->
+     and fill LEADER below in the script (name in each language, role, district).
+     Until then the party logo stands in for the photo and the role is shown as the heading. -->
 <section id="leader"><div class="wrap">
   <h2 data-i="leaderHeading"></h2>
   <p class="lead" data-i="leaderLead"></p>
@@ -183,6 +282,57 @@ footer p{margin:0 0 8px}
   <p class="source"><span data-i="sourceLabel"></span> <a href="https://jdu.org.in/history-of-party/">jdu.org.in</a></p>
 </div></section>
 
+<!-- ============ JD(U) IN NUMBERS ============
+     Figures live in STATS in the script. Each one keeps its source and as-of date. -->
+<section id="numbers"><div class="wrap">
+  <h2 data-i="numHeading"></h2>
+  <p class="lead" data-i="numLead"></p>
+  <div class="stats">
+    <article class="stat lead-stat reveal">
+      <p class="k" data-i="sMlaK"></p>
+      <p class="n"><span data-stat="mla"></span><small data-stat-of="mla"></small></p>
+      <p class="d" data-i="sMlaD"></p>
+      <div class="seats" id="seats" aria-hidden="true"></div>
+      <p class="src" data-src="mla"></p>
+    </article>
+    <article class="stat reveal">
+      <p class="k" data-i="sMpK"></p>
+      <p class="n"><span data-stat="mp"></span></p>
+      <p class="d" data-i="sMpD"></p>
+      <p class="src" data-src="mp"></p>
+    </article>
+    <article class="stat reveal">
+      <p class="k" data-i="sUnionK"></p>
+      <p class="n"><span data-stat="union"></span></p>
+      <ul class="people">
+        <li><b data-i="lalan"></b><span data-i="lalanRole"></span></li>
+        <li><b data-i="rnt"></b><span data-i="rntRole"></span></li>
+      </ul>
+      <p class="src" data-src="union"></p>
+    </article>
+    <article class="stat wide reveal">
+      <p class="k" data-i="sBiharK"></p>
+      <p class="n"><span data-stat="bihar"></span><small data-stat-of="bihar"></small></p>
+      <p class="d" data-i="sBiharD"></p>
+      <p class="src" data-src="bihar"></p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ============ JD(U) MLAs IN BIHAR ============
+     The list is MLAS in the script: [constituency no., constituency, name, 1 if woman]. -->
+<section id="mlas" class="alt"><div class="wrap">
+  <h2 data-i="mlaHeading"></h2>
+  <p class="lead" data-i="mlaLead"></p>
+  <div class="mla-tools">
+    <div><label for="mlaSearch" data-i="mlaSearch"></label><input id="mlaSearch" type="search" autocomplete="off"></div>
+    <p class="mla-count" id="mlaCount" aria-live="polite"></p>
+  </div>
+  <ul class="mlas short" id="mlaList"></ul>
+  <button type="button" class="more" id="mlaMore" aria-controls="mlaList" aria-expanded="false"></button>
+  <p class="mla-src"><span data-i="sourceLabel"></span> <a href="https://vidhansabha.bihar.gov.in/Knowyourmla.html">vidhansabha.bihar.gov.in</a>, <span data-i="mlaAsOf"></span></p>
+</div></section>
+
 <section id="vision"><div class="wrap">
   <h2 data-i="visionHeading"></h2>
   <p class="lead" data-i="visionLead"></p>
@@ -205,10 +355,12 @@ footer p{margin:0 0 8px}
   <p class="lead" data-i="joinLead"></p>
   <div class="contact-box">
     <form id="joinForm">
-      <label for="n" data-i="fName"></label><input id="n" name="name" required>
-      <label for="p" data-i="fPhone"></label><input id="p" name="phone" type="tel" required>
+      <label for="n" data-i="fName"></label><input id="n" name="name" autocomplete="name" required>
+      <label for="p" data-i="fPhone"></label><input id="p" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
       <label for="d" data-i="fDistrict"></label><select id="d" name="district" required></select>
       <label for="m" data-i="fMsg"></label><textarea id="m" name="message" rows="3"></textarea>
+      <label class="consent" for="c"><input id="c" name="consent" type="checkbox" required><span data-i="fConsent"></span></label>
+      <p class="privacy" data-i="fPrivacy"></p>
       <button type="submit" data-i="fSend"></button>
     </form>
     <div class="card"><h3 data-i="howH"></h3><p data-i="how"></p></div>
@@ -230,12 +382,12 @@ footer p{margin:0 0 8px}
       <h3 data-i="centralOffice"></h3>
       <p>7, Jantar Mantar Road, New Delhi 110001</p>
       <ul class="lines">
-        <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>011-23368804 / 011-23368833</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+911123368804">011-23368804</a> / <a href="tel:+911123368833">011-23368833</a></span></li>
         <li><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:jducentraloffice@gmail.com">jducentraloffice@gmail.com</a></li>
       </ul>
     </div>
-    <iframe class="map" title="Map" loading="lazy"
-      src="https://www.google.com/maps?q=DC+Office+Tezpur+Sonitpur+Assam&output=embed"></iframe>
+    <iframe class="map" title="Map" data-i-title="mapTitle" loading="lazy"
+      src="https://www.google.com/maps?q=Gonesh+Ghat,+Tezpur,+Sonitpur,+Assam+784001&output=embed"></iframe>
   </div>
 </div></section>
 
@@ -251,7 +403,8 @@ footer p{margin:0 0 8px}
 <script>
 /* ===== EDIT HERE: Assam leader ===== */
 const LEADER = {
-  name:  { en: "[Leader's name]", hi: "[नेता का नाम]", as: "[নেতাৰ নাম]" },
+  // Leave the names empty until confirmed: the role is then shown as the heading.
+  name:  { en: "", hi: "", as: "" },
   place: { en: "Assam Pradesh",   hi: "असम प्रदेश",   as: "অসম প্ৰদেশ" },
   quote: { en: "Development with justice for every village and town of Assam.",
            hi: "असम के हर गाँव और शहर के लिए न्याय के साथ विकास।",
@@ -259,7 +412,17 @@ const LEADER = {
 };
 
 const T = {
-en:{skip:"Skip to content",brand:"Janata Dal (United), Assam",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
+en:{pageTitle:"Janata Dal (United), Assam",pageDesc:"Janata Dal (United), Assam Pradesh. Development with justice for every person in Assam.",
+menu:"Menu",navNumbers:"Numbers",navJoin:"Join",mapTitle:"Map of the Assam Pradesh office, Tezpur",
+numHeading:"JD(U) in numbers",numLead:"Elected members and ministers of Janata Dal (United), as published by official sources.",
+sMlaK:"MLAs in the Bihar Vidhan Sabha",sMlaD:"JD(U) holds 85 of the 243 seats in the Bihar Legislative Assembly.",ofSeats:"of 243",
+sMpK:"Members of Parliament",sMpD:"12 in the Lok Sabha and 4 in the Rajya Sabha.",
+sUnionK:"Union ministers",lalan:"Shri Rajiv Ranjan Singh (Lalan Singh)",lalanRole:"Cabinet Minister, Panchayati Raj; Fisheries, Animal Husbandry and Dairying",rnt:"Shri Ram Nath Thakur",rntRole:"Minister of State, Agriculture and Farmers Welfare",
+sBiharK:"Ministers in the Government of Bihar",sBiharD:"JD(U) has 15 of the 35 members of the Bihar council of ministers, including both Deputy Chief Ministers.",ofCouncil:"of 35",
+asOf:"as of",srcMla:"Bihar Vidhan Sabha, party position",srcMp:"jdu.org.in; Election Commission of India",srcUnion:"PM India, Council of Ministers",srcBihar:"All India Radio News",
+mlaHeading:"Our MLAs in Bihar",mlaLead:"All 85 JD(U) members of the Bihar Vidhan Sabha, by constituency. 10 of them are women.",mlaSearch:"Search by name or constituency",mlaShowAll:"Show all 85 MLAs",mlaShowLess:"Show fewer",mlaNone:"No MLA matches your search.",mlaShown:"Showing {n} of 85",mlaNo:"Constituency",mlaAsOf:"list as of 14 October 2026",
+fSelect:"Select your district",fConsent:"I agree that JD(U) Assam may use my name, mobile number and district to contact me about membership.",fPrivacy:"Your details are sent by email to the Assam office and used only for membership. To have them removed, write to jduasom@gmail.com.",
+skip:"Skip to content",brand:"Janata Dal (United), Assam",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
 navLeader:"Our Leader",navAbout:"About",navVision:"Vision",navNews:"News",navContact:"Contact",
 heroTitle:"Development with justice, for every person in Assam",heroText:"Janata Dal (United) stands for social justice, secularism and inclusive growth. The Assam Pradesh unit carries that commitment to every district of the state.",
 leaderHeading:"Our leader in Assam",leaderLead:"Leading JD(U)'s work across Assam",leaderRole:"State President, JD(U) Assam",
@@ -267,7 +430,7 @@ nkName:"Shri Nitish Kumar",nkRole:"National President, Janata Dal (United)",
 historyHeading:"History of the party",sourceLabel:"Source:",
 aboutHeading:"About JD(U)",aboutLead:"Janata Dal (United) was founded on 30 October 2003 on the principles of development with social justice and secularism. As a carrier of socialist thought, the party works for the upliftment of the last person in society.",
 t2003H:"2003: Formation",t2003:"Janata Dal (United) was formed by the merger of the Janata Dal, Lok Shakti and the Samata Party. On 30 October 2003 the Samata Party, led by the late George Fernandes and Shri Nitish Kumar, merged with the Janata Dal. The merged party was named Janata Dal (United), and the Janata Dal's arrow symbol together with the Samata Party's green and white flag became its election symbol.",
-tGrowthH:"Expansion",tGrowth:"As a carrier of socialist thought, working to uplift the last person in society, JD(U) has grown steadily. In a short time it built a strong presence in Bihar and in other states. The people of Bihar, Jharkhand, Manipur, Nagaland and Arunachal Pradesh have placed their trust in JD(U) for inclusive development. Last year 75 lakh people across the country took JD(U) membership, pledging to strengthen and spread socialist thought.",
+tGrowthH:"Expansion",tGrowth:"Working to uplift the last person in society, JD(U) has grown steadily. In a short time it built a strong presence in Bihar and in other states. The people of Bihar, Jharkhand, Manipur, Nagaland and Arunachal Pradesh have placed their trust in JD(U) for inclusive development.",
 t2005H:"Since 2005",t2005:"JD(U) has been in government in Bihar continuously since 2005. The party has also played an active role in national politics, holding charge of various ministries at the Centre and contributing to the country's development.",
 tAssamH:"Assam",tAssam:"The Assam Pradesh unit works from its office in Tezpur, Sonitpur.",
 visionHeading:"Our vision for Assam",visionLead:"The principles JD(U) has put into practice, applied to Assam's needs.",
@@ -282,15 +445,25 @@ howH:"How it works",how:"The form opens your email app with your details address
 contactHeading:"Contact",assamOffice:"Assam Pradesh office",centralOffice:"Central office",
 addrFull:"Gonesh Ghat, Near DC Office, Tezpur, Dist. Sonitpur 784001, Assam",follow:"Follow JD(U)",national:"National website"},
 
-hi:{skip:"मुख्य सामग्री पर जाएँ",brand:"जनता दल (यूनाइटेड), असम",brandSub:"असम प्रदेश",addrShort:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, शोणितपुर 784001",
+hi:{pageTitle:"जनता दल (यूनाइटेड), असम",pageDesc:"जनता दल (यूनाइटेड), असम प्रदेश। असम के हर व्यक्ति के लिए न्याय के साथ विकास।",
+menu:"मेनू",navNumbers:"आँकड़े",navJoin:"जुड़ें",mapTitle:"असम प्रदेश कार्यालय, तेजपुर का नक्शा",
+numHeading:"आँकड़ों में जदयू",numLead:"जनता दल (यूनाइटेड) के निर्वाचित सदस्य और मंत्री, आधिकारिक स्रोतों के अनुसार।",
+sMlaK:"बिहार विधानसभा में विधायक",sMlaD:"बिहार विधानसभा की 243 सीटों में से 85 जदयू के पास हैं।",ofSeats:"/ 243",
+sMpK:"सांसद",sMpD:"लोकसभा में 12 और राज्यसभा में 4।",
+sUnionK:"केंद्रीय मंत्री",lalan:"श्री राजीव रंजन सिंह (ललन सिंह)",lalanRole:"कैबिनेट मंत्री, पंचायती राज; मत्स्यपालन, पशुपालन और डेयरी",rnt:"श्री रामनाथ ठाकुर",rntRole:"राज्य मंत्री, कृषि एवं किसान कल्याण",
+sBiharK:"बिहार सरकार में मंत्री",sBiharD:"बिहार मंत्रिपरिषद के 35 सदस्यों में से 15 जदयू के हैं, जिनमें दोनों उपमुख्यमंत्री शामिल हैं।",ofCouncil:"/ 35",
+asOf:"तिथि",srcMla:"बिहार विधानसभा, दलीय स्थिति",srcMp:"jdu.org.in; भारत निर्वाचन आयोग",srcUnion:"PM India, मंत्रिपरिषद",srcBihar:"आकाशवाणी समाचार",
+mlaHeading:"बिहार में हमारे विधायक",mlaLead:"बिहार विधानसभा में जदयू के सभी 85 सदस्य, निर्वाचन क्षेत्र के अनुसार। इनमें 10 महिलाएँ हैं।",mlaSearch:"नाम या निर्वाचन क्षेत्र से खोजें",mlaShowAll:"सभी 85 विधायक देखें",mlaShowLess:"कम दिखाएँ",mlaNone:"आपकी खोज से कोई विधायक नहीं मिला।",mlaShown:"85 में से {n} दिख रहे हैं",mlaNo:"निर्वाचन क्षेत्र",mlaAsOf:"सूची 14 अक्टूबर 2026 तक",
+fSelect:"अपना ज़िला चुनें",fConsent:"मैं सहमत हूँ कि जदयू असम सदस्यता के बारे में मुझसे संपर्क करने के लिए मेरे नाम, मोबाइल नंबर और ज़िले का उपयोग कर सकता है।",fPrivacy:"आपका विवरण ईमेल से असम कार्यालय को भेजा जाता है और केवल सदस्यता के लिए उपयोग होता है। इसे हटवाने के लिए jduasom@gmail.com पर लिखें।",
+skip:"मुख्य सामग्री पर जाएँ",brand:"जनता दल (यूनाइटेड), असम",brandSub:"असम प्रदेश",addrShort:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, शोणितपुर 784001",
 navLeader:"हमारे नेता",navAbout:"परिचय",navVision:"विज़न",navNews:"समाचार",navContact:"संपर्क",
 heroTitle:"न्याय के साथ विकास, असम के हर व्यक्ति के लिए",heroText:"जनता दल (यूनाइटेड) सामाजिक न्याय, धर्मनिरपेक्षता और समावेशी विकास के लिए प्रतिबद्ध है। असम प्रदेश इकाई इस संकल्प को राज्य के हर ज़िले तक ले जा रही है।",
 leaderHeading:"असम में हमारे नेता",leaderLead:"पूरे असम में जदयू के कार्य का नेतृत्व।",leaderRole:"प्रदेश अध्यक्ष, जदयू असम",
 nkName:"श्री नीतीश कुमार",nkRole:"राष्ट्रीय अध्यक्ष, जनता दल (यूनाइटेड)",
 historyHeading:"पार्टी का इतिहास",sourceLabel:"स्रोत:",
 aboutHeading:"जदयू का परिचय",aboutLead:"सामाजिक न्याय के साथ विकास और धर्मनिरपेक्षता के सिद्धांत को लेकर जनता दल (यूनाइटेड) की स्थापना 30 अक्टूबर 2003 को हुई। समाजवादी विचारधारा के वाहक के रूप में पार्टी समाज के अंतिम व्यक्ति के उत्थान के लिए काम करती है।",
-t2003H:"2003: गठन",t2003:"जनता दल (यूनाइटेड) का गठन जनता दल , लोक शक्ति और समता पार्टी के विलय के साथ हुआ था। 30 अक्टूबर 2003 को स्व. जॉर्ज फर्नांडीस और श्री नीतीश कुमार के नेतृत्व वाली समता पार्टी का जनता दल में विलय हो गया । विलय की गई इकाई को जनता दल (यूनाइटेड) कहा गया, जिसमें जनता दल का तीर चिन्ह और समता पार्टी का हरा और सफेद झंडा मिलकर जनता दल (यूनाइटेड) का चुनाव चिन्ह बना।",
-tGrowthH:"विस्तार",tGrowth:"समाजवादी विचारधारा के वाहक के रूप में समाज के अंतिम व्यक्ति का उत्थान सुनिश्चित करते हुए जदयू का निरंतर प्रसार होता गया। अल्प अवधि में जदयू ने बिहार सहित अन्य राज्यों में भी अपनी मजबूत उपस्थिति दर्ज करवायी। बिहार, झारखंड, मणिपुर, नागालैंड, अरुणाचल प्रदेश की जनता ने जदयू को लेकर समावेशी विकास के लिए अपना भरोसा व्यक्त किया। पिछले वर्ष देश के 75 लाख लोगों ने जदयू की सदस्यता लेकर समाजवादी विचारधारा की मजबूती और विस्तार के लिए संकल्पित हुए।",
+t2003H:"2003: गठन",t2003:"जनता दल (यूनाइटेड) का गठन जनता दल, लोक शक्ति और समता पार्टी के विलय के साथ हुआ था। 30 अक्टूबर 2003 को स्व. जॉर्ज फर्नांडीस और श्री नीतीश कुमार के नेतृत्व वाली समता पार्टी का जनता दल में विलय हो गया। विलय की गई इकाई को जनता दल (यूनाइटेड) कहा गया, जिसमें जनता दल का तीर चिन्ह और समता पार्टी का हरा और सफेद झंडा मिलकर जनता दल (यूनाइटेड) का चुनाव चिन्ह बना।",
+tGrowthH:"विस्तार",tGrowth:"समाज के अंतिम व्यक्ति का उत्थान सुनिश्चित करते हुए जदयू का निरंतर प्रसार होता गया। अल्प अवधि में जदयू ने बिहार सहित अन्य राज्यों में भी अपनी मजबूत उपस्थिति दर्ज करवायी। बिहार, झारखंड, मणिपुर, नागालैंड, अरुणाचल प्रदेश की जनता ने जदयू को लेकर समावेशी विकास के लिए अपना भरोसा व्यक्त किया।",
 t2005H:"2005 से",t2005:"जदयू बिहार में 2005 से लगातार सरकार के रूप में प्रतिनिधित्व कर रही है। जिसके साथ ही पार्टी ने राष्ट्रीय राजनीति में अपनी सक्रिय भूमिका निभाते हुए केंद्र के विभिन्न विभागों की जिम्मेदारी का निर्वहन कर देश के विकास में अपना योगदान दिया।",
 tAssamH:"असम",tAssam:"असम प्रदेश इकाई शोणितपुर के तेजपुर स्थित कार्यालय से कार्य करती है।",
 visionHeading:"असम के लिए हमारा विज़न",visionLead:"जदयू द्वारा लागू किए गए सिद्धांत, असम की ज़रूरतों के अनुसार।",
@@ -305,7 +478,17 @@ howH:"यह कैसे काम करता है",how:"फ़ॉर्म
 contactHeading:"संपर्क",assamOffice:"असम प्रदेश कार्यालय",centralOffice:"केंद्रीय कार्यालय",
 addrFull:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, ज़िला शोणितपुर 784001, असम",follow:"जदयू को फ़ॉलो करें",national:"राष्ट्रीय वेबसाइट"},
 
-as:{skip:"মূল বিষয়বস্তুলৈ যাওক",brand:"জনতা দল (সংযুক্ত), অসম",brandSub:"অসম প্ৰদেশ",addrShort:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, শোণিতপুৰ ৭৮৪০০১",
+as:{pageTitle:"জনতা দল (সংযুক্ত), অসম",pageDesc:"জনতা দল (সংযুক্ত), অসম প্ৰদেশ। অসমৰ প্ৰতিজন লোকৰ বাবে ন্যায়ৰ সৈতে উন্নয়ন।",
+menu:"মেনু",navNumbers:"পৰিসংখ্যা",navJoin:"যোগদান",mapTitle:"অসম প্ৰদেশ কাৰ্যালয়, তেজপুৰৰ মানচিত্ৰ",
+numHeading:"সংখ্যাত জনতা দল (সংযুক্ত)",numLead:"জনতা দল (সংযুক্ত)ৰ নিৰ্বাচিত সদস্য আৰু মন্ত্ৰী, চৰকাৰী উৎস অনুসৰি।",
+sMlaK:"বিহাৰ বিধানসভাৰ বিধায়ক",sMlaD:"বিহাৰ বিধানসভাৰ ২৪৩টা আসনৰ ৮৫টা জনতা দল (সংযুক্ত)ৰ।",ofSeats:"/ ২৪৩",
+sMpK:"সাংসদ",sMpD:"লোকসভাত ১২ জন আৰু ৰাজ্যসভাত ৪ জন।",
+sUnionK:"কেন্দ্ৰীয় মন্ত্ৰী",lalan:"শ্ৰী ৰাজীৱ ৰঞ্জন সিং (ললন সিং)",lalanRole:"কেবিনেট মন্ত্ৰী, পঞ্চায়তী ৰাজ; মৎস্য, পশুপালন আৰু গাখীৰ উদ্যোগ",rnt:"শ্ৰী ৰামনাথ ঠাকুৰ",rntRole:"ৰাজ্যিক মন্ত্ৰী, কৃষি আৰু কৃষক কল্যাণ",
+sBiharK:"বিহাৰ চৰকাৰৰ মন্ত্ৰী",sBiharD:"বিহাৰ মন্ত্ৰীপৰিষদৰ ৩৫ জন সদস্যৰ ১৫ জন জনতা দল (সংযুক্ত)ৰ, দুয়োজন উপমুখ্যমন্ত্ৰীকে ধৰি।",ofCouncil:"/ ৩৫",
+asOf:"তাৰিখ",srcMla:"বিহাৰ বিধানসভা, দলীয় স্থিতি",srcMp:"jdu.org.in; ভাৰতৰ নিৰ্বাচন আয়োগ",srcUnion:"PM India, মন্ত্ৰীপৰিষদ",srcBihar:"আকাশবাণী বাতৰি",
+mlaHeading:"বিহাৰত আমাৰ বিধায়ক",mlaLead:"বিহাৰ বিধানসভাত জনতা দল (সংযুক্ত)ৰ সকলো ৮৫ জন সদস্য, সমষ্টি অনুসৰি। ইয়াৰে ১০ জন মহিলা।",mlaSearch:"নাম বা সমষ্টিৰে বিচাৰক",mlaShowAll:"সকলো ৮৫ জন বিধায়ক চাওক",mlaShowLess:"কম দেখুৱাওক",mlaNone:"আপোনাৰ সন্ধানৰ সৈতে কোনো বিধায়ক মিলা নাই।",mlaShown:"৮৫ জনৰ {n} জন দেখুওৱা হৈছে",mlaNo:"সমষ্টি",mlaAsOf:"১৪ অক্টোবৰ ২০২৬ লৈকে তালিকা",
+fSelect:"আপোনাৰ জিলা বাছক",fConsent:"সদস্যপদৰ বিষয়ে মোৰ সৈতে যোগাযোগ কৰিবলৈ জনতা দল (সংযুক্ত) অসমে মোৰ নাম, মোবাইল নম্বৰ আৰু জিলা ব্যৱহাৰ কৰিব পাৰে বুলি মই সন্মতি দিওঁ।",fPrivacy:"আপোনাৰ বিৱৰণ ইমেইলেৰে অসম কাৰ্যালয়লৈ পঠিওৱা হয় আৰু কেৱল সদস্যপদৰ বাবে ব্যৱহাৰ কৰা হয়। আঁতৰাবলৈ jduasom@gmail.com লৈ লিখক।",
+skip:"মূল বিষয়বস্তুলৈ যাওক",brand:"জনতা দল (সংযুক্ত), অসম",brandSub:"অসম প্ৰদেশ",addrShort:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, শোণিতপুৰ ৭৮৪০০১",
 navLeader:"আমাৰ নেতা",navAbout:"আমাৰ বিষয়ে",navVision:"লক্ষ্য",navNews:"বাতৰি",navContact:"যোগাযোগ",
 heroTitle:"ন্যায়ৰ সৈতে উন্নয়ন, অসমৰ প্ৰতিজন লোকৰ বাবে",heroText:"জনতা দল (সংযুক্ত) সামাজিক ন্যায়, ধৰ্মনিৰপেক্ষতা আৰু সৰ্বাংগীণ উন্নয়নৰ বাবে থিয় দিয়ে। অসম প্ৰদেশ শাখাই এই প্ৰতিশ্ৰুতি ৰাজ্যৰ প্ৰতিখন জিলালৈ লৈ যায়।",
 leaderHeading:"অসমত আমাৰ নেতা",leaderLead:"সমগ্ৰ অসমত জনতা দল (সংযুক্ত)ৰ কামৰ নেতৃত্ব।",leaderRole:"প্ৰদেশ সভাপতি, জনতা দল (সংযুক্ত) অসম",
@@ -313,7 +496,7 @@ nkName:"শ্ৰী নীতীশ কুমাৰ",nkRole:"ৰাষ্ট্
 historyHeading:"দলৰ ইতিহাস",sourceLabel:"উৎস:",
 aboutHeading:"জনতা দল (সংযুক্ত)ৰ বিষয়ে",aboutLead:"সামাজিক ন্যায়ৰ সৈতে উন্নয়ন আৰু ধৰ্মনিৰপেক্ষতাৰ নীতিৰে ২০০৩ চনৰ ৩০ অক্টোবৰত জনতা দল (সংযুক্ত) প্ৰতিষ্ঠা হয়। সমাজবাদী চিন্তাধাৰাৰ বাহক হিচাপে দলটোৱে সমাজৰ শেষ ব্যক্তিজনৰ উন্নতিৰ বাবে কাম কৰে।",
 t2003H:"২০০৩: গঠন",t2003:"জনতা দল, লোক শক্তি আৰু সমতা পাৰ্টিৰ একত্ৰীকৰণৰ জৰিয়তে জনতা দল (সংযুক্ত) গঠন হৈছিল। ২০০৩ চনৰ ৩০ অক্টোবৰত প্ৰয়াত জৰ্জ ফাৰ্নাণ্ডেজ আৰু শ্ৰী নীতীশ কুমাৰৰ নেতৃত্বাধীন সমতা পাৰ্টি জনতা দলৰ সৈতে একত্ৰিত হয়। একত্ৰিত দলটোৰ নাম জনতা দল (সংযুক্ত) ৰখা হয়, আৰু জনতা দলৰ কাঁড় চিহ্ন আৰু সমতা পাৰ্টিৰ সেউজীয়া-বগা পতাকা মিলি দলটোৰ নিৰ্বাচনী চিহ্ন হয়।",
-tGrowthH:"বিস্তাৰ",tGrowth:"সমাজবাদী চিন্তাধাৰাৰ বাহক হিচাপে সমাজৰ শেষ ব্যক্তিজনৰ উন্নতি নিশ্চিত কৰি জনতা দল (সংযুক্ত)ৰ নিৰন্তৰ বিস্তাৰ ঘটি আহিছে। কম সময়ৰ ভিতৰতে দলটোৱে বিহাৰৰ লগতে অন্যান্য ৰাজ্যতো শক্তিশালী উপস্থিতি গঢ়ি তোলে। বিহাৰ, ঝাৰখণ্ড, মণিপুৰ, নাগালেণ্ড আৰু অৰুণাচল প্ৰদেশৰ জনসাধাৰণে সৰ্বাংগীণ উন্নয়নৰ বাবে দলটোৰ ওপৰত আস্থা প্ৰকাশ কৰিছে। যোৱা বছৰ দেশৰ ৭৫ লাখ লোকে দলটোৰ সদস্যপদ লৈ সমাজবাদী চিন্তাধাৰাক শক্তিশালী আৰু বিস্তাৰিত কৰাৰ সংকল্প লৈছে।",
+tGrowthH:"বিস্তাৰ",tGrowth:"সমাজৰ শেষ ব্যক্তিজনৰ উন্নতি নিশ্চিত কৰি জনতা দল (সংযুক্ত)ৰ নিৰন্তৰ বিস্তাৰ ঘটি আহিছে। কম সময়ৰ ভিতৰতে দলটোৱে বিহাৰৰ লগতে অন্যান্য ৰাজ্যতো শক্তিশালী উপস্থিতি গঢ়ি তোলে। বিহাৰ, ঝাৰখণ্ড, মণিপুৰ, নাগালেণ্ড আৰু অৰুণাচল প্ৰদেশৰ জনসাধাৰণে সৰ্বাংগীণ উন্নয়নৰ বাবে দলটোৰ ওপৰত আস্থা প্ৰকাশ কৰিছে।",
 t2005H:"২০০৫ চনৰ পৰা",t2005:"২০০৫ চনৰ পৰা জনতা দল (সংযুক্ত) বিহাৰত অবিৰতভাৱে চৰকাৰত আছে। ইয়াৰ লগতে দলটোৱে ৰাষ্ট্ৰীয় ৰাজনীতিত সক্ৰিয় ভূমিকা পালন কৰি কেন্দ্ৰৰ বিভিন্ন বিভাগৰ দায়িত্ব বহন কৰিছে আৰু দেশৰ উন্নয়নত অৰিহণা যোগাইছে।",
 tAssamH:"অসম",tAssam:"অসম প্ৰদেশ শাখাই শোণিতপুৰৰ তেজপুৰত থকা কাৰ্যালয়ৰ পৰা কাম কৰে।",
 visionHeading:"অসমৰ বাবে আমাৰ লক্ষ্য",visionLead:"দলটোৱে কাৰ্যকৰী কৰা নীতিসমূহ, অসমৰ প্ৰয়োজন অনুসৰি।",
@@ -329,21 +512,87 @@ contactHeading:"যোগাযোগ",assamOffice:"অসম প্ৰদেশ
 addrFull:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, জিলা শোণিতপুৰ ৭৮৪০০১, অসম",follow:"অনুসৰণ কৰক",national:"ৰাষ্ট্ৰীয় ৱেবছাইট"}
 };
 
+/* ===== EDIT HERE: JD(U) in numbers =====
+   Update a value, its date (YYYY-MM-DD) and its source link together. */
+const STATS = {
+  mla:   { value: 85, of: "ofSeats",   asOf: "2026-10-14", src: "srcMla",   url: "https://vidhansabha.bihar.gov.in/pdf/Party%20in%20position.pdf" },
+  mp:    { value: 16,                  asOf: "2026-12-11", src: "srcMp",    url: "https://jdu.org.in/elected-members/" },
+  union: { value: 2,                   asOf: "2026-12-11", src: "srcUnion", url: "https://www.pmindia.gov.in/en/council-of-ministers/" },
+  bihar: { value: 15, of: "ofCouncil", asOf: "2026-05-07", src: "srcBihar", url: "https://newsonair.gov.in/bihar-chief-minister-samrat-chaudhary-expands-his-cabinet-32-ministers-including-nitish-kumars-son-take-oath-as-new-ministers/" }
+};
+const SEATS_TOTAL = 243;
+
+/* JD(U) MLAs, Bihar Vidhan Sabha (vidhansabha.bihar.gov.in, Know Your MLA). [no., constituency, name, 1 if woman] */
+const MLAS = [[9,"Sikta","Sammridh Varma",0],[12,"Narkatia","Vishal Kumar",0],[15,"Kesaria","Shalini Mishra",1],[22,"Sheohar","Shweta Gupta",1],[26,"Sursand","Prof. Nagendra Raut",0],[29,"Runnisaidpur","Pankaj Kumar Mishra",0],[31,"Harlakhi","Sudhanshu Shekhar",0],[34,"Babubarhi","Mina Kumari",1],[39,"Phulparas","Sheela Kumari",1],[40,"Laukaha","Satish Kumar Shah",0],[41,"Nirmali","Aniruddha Prasad Yadav",0],[42,"Pipra","Rambilash Kamat",0],[43,"Supaul","Bijendra Prasad Yadav",0],[44,"Triveniganj (SC)","Sonam Rani",1],[53,"Thakurganj","Gopal Kumar Agarwal",0],[60,"Rupauli","Kaladhar Prasad Mandal",0],[61,"Dhamdaha","Leshi Singh",1],[64,"Kadwa","Dulal Chandra Goswami",0],[68,"Barari","Bijay Singh",0],[70,"Alamnagar","Narendra Narayan Yadav",0],[71,"Bihariganj","Niranjan Kumar Mehta",0],[72,"Singheshwar (SC)","Ramesh Rishi",0],[74,"Sonbarsha (SC)","Ratnesh Sada",0],[78,"Kusheshwar Asthan (SC)","Atirek Kumar",0],[80,"Benipur","Binay Kumar Choudhary",0],[82,"Darbhanga Rural","Rajesh Kumar Mandal",0],[85,"Bahadurpur","Madan Sahni",0],[88,"Gaighat","Komal Singh",1],[90,"Minapur","Ajay Kumar",0],[92,"Sakra (SC)","Aditya Kumar",0],[95,"Kanti","Ajit Kumar",0],[100,"Barauli","Manjeet Kumar Singh",0],[102,"Kuchaikote","Amrendra Kumar Pandey",0],[103,"Bhore (SC)","Sunil Kumar",0],[104,"Hathua","Ramsewak Singh",0],[106,"Ziradei","Bhism Pratap Singh",0],[110,"Barharia","Indradev Singh",0],[112,"Maharajganj","Hem Narayan Sah",0],[113,"Ekma","Manoranjan Singh",0],[114,"Manjhi","Randhir Kumar Singh",0],[125,"Vaishali","Siddharth Patel",0],[127,"Raja Pakar (SC)","Mahendra Ram",0],[129,"Mahnar","Umesh Singh Kushwaha",0],[131,"Kalyanpur (SC)","Maheshwar Hazari",0],[132,"Warisnagar","Manzarik Mrinal",0],[133,"Samastipur","Ashwamedh Devi",1],[136,"Sarairanjan","Vijay Kumar Choudhary",0],[140,"Hasanpur","Raj Kumar Ray",0],[141,"Cheria Bariarpur","Abhishek Anand",0],[148,"Alauli (SC)","Ram Chandra Sada",0],[149,"Khagaria","Bablu Kumar",0],[150,"Beldaur","Panna Lal Singh \"Patel\"",0],[153,"Gopalpur","Shailesh Kumar alias Bulo Mandal",0],[155,"Kahalgaon","Shubhanand Mukesh",0],[157,"Sultanganj","Lalit Narayan Mandal",0],[159,"Amarpur","Jayant Raj",0],[160,"Dhoraiya (SC)","Manish Kumar",0],[163,"Belhar","Manoj Yadav",0],[166,"Jamalpur","Nachiketa",0],[167,"Suryagarha","Ramanand Mandal",0],[169,"Sheikhpura","Randhir Kumar Soni",0],[170,"Barbigha","Dr. Kumar Puspanjay",0],[171,"Asthawan","Jitendra Kumar",0],[173,"Rajgir (SC)","Kaushal Kishore",0],[174,"Islampur","Ruhail Ranjan",0],[175,"Hilsa","Krishna Murari Sharan urf Prem Mukhiya",0],[176,"Nalanda","Shrawon Kumar",0],[177,"Harnaut","Hari Narayan Singh",0],[178,"Mokama","Anant Kumar Singh",0],[188,"Phulwari (SC)","Shyam Rajak",0],[189,"Masaurhi (SC)","Arun Manjhi",0],[192,"Sandesh","Radha Charan Sah",0],[197,"Jagdishpur","Sribhagwan Singh Kushwaha",0],[201,"Dumraon","Rahul Kumar Singh",0],[202,"Rajpur (SC)","Santosh Kumar Nirala",0],[206,"Chainpur","Md. Zama Khan",0],[209,"Kargahar","Bashisth Singh",0],[211,"Nokha","Nagendra Chandravanshi",0],[215,"Kurtha","Pappu Kumar Verma",0],[217,"Ghosi","Rituraj Kumar",0],[221,"Nabinagar","Chetan Anand",0],[224,"Rafiganj","Pramod Kumar Singh",0],[232,"Belaganj","Manorma Devi",1],[237,"Nawada","Vibha Devi",1],[242,"Jhajha","Damodar Rawat",0]];
+
 const districts=["Bajali","Baksa","Barpeta","Biswanath","Bongaigaon","Cachar","Charaideo","Chirang","Darrang","Dhemaji","Dhubri","Dibrugarh","Dima Hasao","Goalpara","Golaghat","Hailakandi","Hojai","Jorhat","Kamrup","Kamrup Metropolitan","Karbi Anglong","Kokrajhar","Lakhimpur","Majuli","Morigaon","Nagaon","Nalbari","Sivasagar","Sonitpur","South Salmara-Mankachar","Sribhumi (Karimganj)","Tamulpur","Tinsukia","Udalguri","West Karbi Anglong"];
-document.getElementById("d").innerHTML='<option value="">—</option>'+districts.map(d=>`<option>${d}</option>`).join("");
+const districtSelect=document.getElementById("d");
+districtSelect.innerHTML='<option value="" data-i="fSelect"></option>'+districts.map(d=>`<option>${d}</option>`).join("");
+
+const LOCALE={en:"en-IN",hi:"hi-IN",as:"as-IN"};
+const num=(n,l)=>{try{return new Intl.NumberFormat(LOCALE[l],l==="as"?{numberingSystem:"beng"}:{}).format(n)}catch(e){return String(n)}};
+const day=(iso,l)=>{try{return new Intl.DateTimeFormat(LOCALE[l],{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(iso+"T00:00:00Z"))}catch(e){return iso}};
+
+const seats=document.getElementById("seats");
+seats.innerHTML=Array.from({length:SEATS_TOTAL},(_,i)=>i<STATS.mla.value?'<i class="on"></i>':'<i></i>').join("");
+
+/* mobile menu */
+const menuBtn=document.querySelector(".menu-btn"),siteNav=document.getElementById("siteNav");
+const setMenu=open=>{menuBtn.setAttribute("aria-expanded",open);siteNav.classList.toggle("open",open);};
+menuBtn.onclick=()=>setMenu(menuBtn.getAttribute("aria-expanded")!=="true");
+siteNav.addEventListener("click",e=>{if(e.target.closest("a"))setMenu(false);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&siteNav.classList.contains("open")){setMenu(false);menuBtn.focus();}});
+
+/* MLA list */
+let lang="en",showAll=false;
+const list=document.getElementById("mlaList"),more=document.getElementById("mlaMore"),search=document.getElementById("mlaSearch"),count=document.getElementById("mlaCount");
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function renderMlas(){
+  const q=search.value.trim().toLowerCase();
+  const rows=MLAS.filter(([no,c,n])=>!q||n.toLowerCase().includes(q)||c.toLowerCase().includes(q)||String(no)===q);
+  list.innerHTML=rows.length?rows.map(([no,c,n])=>`<li><b>${esc(n)}</b><span>${esc(c)}, ${T[lang].mlaNo} ${num(no,lang)}</span></li>`).join(""):`<li><span>${T[lang].mlaNone}</span></li>`;
+  const short=!q&&!showAll;
+  list.classList.toggle("short",short);
+  more.hidden=!!q;
+  more.textContent=showAll?T[lang].mlaShowLess:T[lang].mlaShowAll;
+  more.setAttribute("aria-expanded",showAll);
+  count.textContent=q?T[lang].mlaShown.replace("{n}",num(rows.length,lang)):"";
+}
+search.addEventListener("input",renderMlas);
+more.onclick=()=>{showAll=!showAll;renderMlas();if(!showAll)document.getElementById("mlas").scrollIntoView({block:"start"});};
 
 const photo=document.getElementById("leaderPhoto");
-const usePlaceholder=()=>{photo.onerror=null;photo.src="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><rect width="400" height="500" fill="#f4f7f5"/><circle cx="200" cy="190" r="80" fill="#d5e3da"/><rect x="90" y="300" width="220" height="140" rx="70" fill="#d5e3da"/><text x="200" y="480" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#075a2b">Leader photo</text></svg>');};
+/* until assets/assam-leader.jpg exists, the party logo stands in for the photo */
+const usePlaceholder=()=>{photo.onerror=null;photo.classList.add("placeholder");photo.src="assets/jdu-logo.png";};
 photo.onerror=usePlaceholder; if(photo.complete && !photo.naturalWidth) usePlaceholder();
 
+const setMeta=(sel,val)=>{const m=document.querySelector(sel); if(m) m.setAttribute("content",val);};
 function setLang(l){
   if(!T[l]) l="en";
+  lang=l;
+  const t=T[l];
   document.documentElement.lang=l;
-  document.querySelectorAll("[data-i]").forEach(el=>{const v=T[l][el.dataset.i]; if(v!==undefined) el.textContent=v;});
-  document.getElementById("leaderName").textContent=LEADER.name[l];
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=t[el.dataset.i]; if(v!==undefined) el.textContent=v;});
+  document.querySelectorAll("[data-i-title]").forEach(el=>{const v=t[el.dataset.iTitle]; if(v!==undefined) el.title=v;});
+  document.title=t.pageTitle;
+  setMeta('meta[name="description"]',t.pageDesc);
+  setMeta('meta[property="og:title"]',t.pageTitle);
+  setMeta('meta[property="og:description"]',t.pageDesc);
+  menuBtn.setAttribute("aria-label",t.menu);
+  for(const [k,s] of Object.entries(STATS)){
+    document.querySelector(`[data-stat="${k}"]`).textContent=num(s.value,l);
+    const of=document.querySelector(`[data-stat-of="${k}"]`); if(of) of.textContent=t[s.of];
+    const src=document.querySelector(`[data-src="${k}"]`);
+    src.innerHTML=`${esc(t.sourceLabel)} <a href="${s.url}">${esc(t[s.src])}</a>, ${esc(t.asOf)} ${esc(day(s.asOf,l))}`;
+  }
+  const hasName=!!LEADER.name[l];
+  const roleEl=document.querySelector("#leader .role");
+  roleEl.hidden=!hasName;
+  document.getElementById("leaderName").textContent=hasName?LEADER.name[l]:t.leaderRole;
   document.getElementById("leaderPlace").textContent=LEADER.place[l];
   document.getElementById("leaderQuote").textContent="“"+LEADER.quote[l]+"”";
-  photo.alt=LEADER.name[l];
+  photo.alt=hasName?LEADER.name[l]+", "+t.leaderRole:t.leaderRole;
+  renderMlas();
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   try{localStorage.setItem("lang",l)}catch(e){}
 }
@@ -364,7 +613,7 @@ if("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: red
 
 document.getElementById("joinForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
   const body=`Name: ${f.get("name")}\nMobile: ${f.get("phone")}\nDistrict: ${f.get("district")}\n\n${f.get("message")}`;
-  location.href="mailto:jduasom@gmail.com?subject="+encodeURIComponent("Membership request – "+f.get("district"))+"&body="+encodeURIComponent(body);};
+  location.href="mailto:jduasom@gmail.com?subject="+encodeURIComponent("Membership request - "+f.get("district"))+"&body="+encodeURIComponent(body);};
 </script>
 </body>
 </html>
