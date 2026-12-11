@@ -43,15 +43,11 @@ nav a:hover{color:var(--green)}
 .langs button:hover{color:var(--ink)}
 .langs button[aria-pressed="true"]{background:var(--green);color:#fff}
 .hero{--shade:linear-gradient(90deg,rgba(7,40,22,.92) 0%,rgba(7,40,22,.8) 36%,rgba(7,40,22,.25) 58%,rgba(7,40,22,.1) 100%);background:var(--shade),url(assets/hero-crowd-1200.jpg) 50% 30%/cover #0a3a20;color:#fff;padding:112px 0;min-height:560px}
+.hero{display:flex;align-items:center}
+.hero>.wrap{width:100%}
 .hero .wrap>div{max-width:520px}
 .hero h1{font-size:2.5rem;font-weight:600;margin:0 0 16px;line-height:1.2;max-width:15em;letter-spacing:-.01em}
-.hero p{font-size:1.125rem;line-height:1.6;max-width:36rem;margin:0 0 32px;color:rgba(255,255,255,.86)}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;height:44px;background:#fff;color:var(--green-dark);padding:0 20px;border-radius:var(--r-control);font-weight:600;text-decoration:none;border:1px solid transparent;transition:background-color .15s var(--ease),transform .12s var(--ease)}
-.btn:hover{background:#eef5f0;color:var(--green-dark)}
-.btn:active{transform:scale(.98)}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
-.btn.ghost:hover{background:rgba(255,255,255,.1);color:#fff}
+.hero p{font-size:1.125rem;line-height:1.6;max-width:36rem;margin:0;color:rgba(255,255,255,.86)}
 section{padding:80px 0}
 section.alt{background:var(--surface)}
 h2{color:var(--ink);font-size:1.75rem;font-weight:600;line-height:1.25;margin:0 0 8px}
@@ -150,10 +146,6 @@ footer p{margin:0 0 8px}
   <div>
     <h1 data-i="heroTitle"></h1>
     <p data-i="heroText"></p>
-    <div class="actions">
-      <a class="btn" href="#join" data-i="btnJoin"></a>
-      <a class="btn ghost" href="#contact" data-i="btnContact"></a>
-    </div>
   </div>
 </div></div>
 
@@ -270,7 +262,6 @@ const T = {
 en:{skip:"Skip to content",brand:"Janata Dal (United), Assam",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
 navLeader:"Our Leader",navAbout:"About",navVision:"Vision",navNews:"News",navContact:"Contact",
 heroTitle:"Development with justice, for every person in Assam",heroText:"Janata Dal (United) stands for social justice, secularism and inclusive growth. The Assam Pradesh unit carries that commitment to every district of the state.",
-btnJoin:"Join the party",btnContact:"Contact us",
 leaderHeading:"Our leader in Assam",leaderLead:"Leading JD(U)'s work across Assam",leaderRole:"State President, JD(U) Assam",
 nkName:"Shri Nitish Kumar",nkRole:"National President, Janata Dal (United)",
 historyHeading:"History of the party",sourceLabel:"Source:",
@@ -294,7 +285,6 @@ addrFull:"Gonesh Ghat, Near DC Office, Tezpur, Dist. Sonitpur 784001, Assam",fol
 hi:{skip:"मुख्य सामग्री पर जाएँ",brand:"जनता दल (यूनाइटेड), असम",brandSub:"असम प्रदेश",addrShort:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, शोणितपुर 784001",
 navLeader:"हमारे नेता",navAbout:"परिचय",navVision:"विज़न",navNews:"समाचार",navContact:"संपर्क",
 heroTitle:"न्याय के साथ विकास, असम के हर व्यक्ति के लिए",heroText:"जनता दल (यूनाइटेड) सामाजिक न्याय, धर्मनिरपेक्षता और समावेशी विकास के लिए प्रतिबद्ध है। असम प्रदेश इकाई इस संकल्प को राज्य के हर ज़िले तक ले जा रही है।",
-btnJoin:"पार्टी से जुड़ें",btnContact:"संपर्क करें",
 leaderHeading:"असम में हमारे नेता",leaderLead:"पूरे असम में जदयू के कार्य का नेतृत्व।",leaderRole:"प्रदेश अध्यक्ष, जदयू असम",
 nkName:"श्री नीतीश कुमार",nkRole:"राष्ट्रीय अध्यक्ष, जनता दल (यूनाइटेड)",
 historyHeading:"पार्टी का इतिहास",sourceLabel:"स्रोत:",
@@ -318,7 +308,6 @@ addrFull:"गणेश घाट, डीसी कार्यालय के �
 as:{skip:"মূল বিষয়বস্তুলৈ যাওক",brand:"জনতা দল (সংযুক্ত), অসম",brandSub:"অসম প্ৰদেশ",addrShort:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, শোণিতপুৰ ৭৮৪০০১",
 navLeader:"আমাৰ নেতা",navAbout:"আমাৰ বিষয়ে",navVision:"লক্ষ্য",navNews:"বাতৰি",navContact:"যোগাযোগ",
 heroTitle:"ন্যায়ৰ সৈতে উন্নয়ন, অসমৰ প্ৰতিজন লোকৰ বাবে",heroText:"জনতা দল (সংযুক্ত) সামাজিক ন্যায়, ধৰ্মনিৰপেক্ষতা আৰু সৰ্বাংগীণ উন্নয়নৰ বাবে থিয় দিয়ে। অসম প্ৰদেশ শাখাই এই প্ৰতিশ্ৰুতি ৰাজ্যৰ প্ৰতিখন জিলালৈ লৈ যায়।",
-btnJoin:"দলত যোগদান কৰক",btnContact:"যোগাযোগ কৰক",
 leaderHeading:"অসমত আমাৰ নেতা",leaderLead:"সমগ্ৰ অসমত জনতা দল (সংযুক্ত)ৰ কামৰ নেতৃত্ব।",leaderRole:"প্ৰদেশ সভাপতি, জনতা দল (সংযুক্ত) অসম",
 nkName:"শ্ৰী নীতীশ কুমাৰ",nkRole:"ৰাষ্ট্ৰীয় সভাপতি, জনতা দল (সংযুক্ত)",
 historyHeading:"দলৰ ইতিহাস",sourceLabel:"উৎস:",
