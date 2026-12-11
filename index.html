@@ -37,7 +37,8 @@
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+section[id]{scroll-margin-top:88px}
 body{margin:0;font-family:"Noto Sans","Noto Sans Bengali","Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);line-height:1.65;background:var(--bg)}
 a{color:var(--green);transition:color .15s var(--ease)}
 a:hover{color:var(--green-dark)}
@@ -46,7 +47,7 @@ a:hover{color:var(--green-dark)}
 .ico{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
 header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:10}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:var(--ink)}
 .brand:hover{color:var(--ink)}
 .brand .mark{height:44px;width:auto;flex:none}
 .brand b{display:block;color:var(--ink);font-size:1.05rem;font-weight:600;line-height:1.25}
@@ -75,7 +76,7 @@ h2{color:var(--ink);font-size:1.75rem;font-weight:600;line-height:1.25;margin:0 
 .card p+p{margin-top:12px}
 /* featured Assam leader */
 .feature{display:grid;grid-template-columns:280px 1fr;gap:40px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r-panel);padding:32px;box-shadow:0 8px 24px rgba(0,0,0,.05)}
-.feature .photo{width:100%;aspect-ratio:4/5;border-radius:var(--r-control);object-fit:cover;object-position:top;background:var(--surface)}
+.feature .photo{width:100%;height:auto;aspect-ratio:4/5;border-radius:var(--r-control);object-fit:cover;object-position:top;background:var(--surface)}
 .feature .role{display:block;color:var(--green);font-size:.9rem;font-weight:500;margin-bottom:4px}
 .feature h3{font-size:2rem;font-weight:600;line-height:1.2;margin:0 0 4px;color:var(--ink)}
 .feature .place{color:var(--muted);margin:0 0 24px}
@@ -98,6 +99,8 @@ h2{color:var(--ink);font-size:1.75rem;font-weight:600;line-height:1.25;margin:0 
 .lines{list-style:none;margin:12px 0 0;padding:0}
 .lines li{display:flex;gap:8px;align-items:center;color:var(--ink-2);margin-top:4px}
 .lines .ico{color:var(--muted)}
+.lines a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.lines li{margin-top:0}
 form label{display:block;font-weight:500;font-size:.95rem;margin:16px 0 4px}
 form label:first-child{margin-top:0}
 form input,form select,form textarea{width:100%;padding:8px 12px;min-height:44px;border:1px solid rgba(27,31,28,.2);border-radius:var(--r-control);font-family:inherit;font-size:1rem;background:#fff;color:var(--ink);transition:border-color .15s var(--ease)}
@@ -112,7 +115,8 @@ footer a{color:#fff}
 footer a:hover{color:#fff}
 footer h4{color:#fff;font-weight:600;margin:0 0 8px}
 footer p{margin:0 0 8px}
-.social{display:flex;flex-wrap:wrap;gap:16px}
+.social{display:flex;flex-wrap:wrap;gap:0 20px}
+.social a,footer p a{display:inline-flex;align-items:center;min-height:44px}
 /* skip link: hidden until focused by keyboard */
 .skip{position:absolute;left:16px;top:-48px;z-index:20;background:var(--green);color:#fff;padding:8px 16px;border-radius:var(--r-control);font-weight:500;text-decoration:none;transition:top .15s var(--ease)}
 .skip:focus{top:12px;color:#fff}
@@ -160,7 +164,7 @@ footer p{margin:0 0 8px}
 .consent{display:flex;gap:10px;align-items:flex-start;margin:20px 0 0;font-weight:400;font-size:.9rem;line-height:1.5;color:var(--ink-2)}
 form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--green)}
 .privacy{margin:8px 0 0;font-size:.85rem;line-height:1.5;color:var(--muted)}
-.feature .photo.placeholder{object-fit:contain;padding:22%;background:var(--surface)}
+.feature .photo.placeholder{object-fit:contain;object-position:center;padding:22%;background:var(--surface)}
 @media (max-width:1080px){
   .menu-btn{display:inline-flex}
   header .wrap{flex-wrap:wrap}
@@ -179,8 +183,28 @@ form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
-@media (max-width:820px){.hero{--shade:linear-gradient(180deg,rgba(7,40,22,.55) 0%,rgba(7,40,22,.85) 55%,rgba(7,40,22,.95) 100%);background-image:var(--shade),url(assets/hero-crowd-768.jpg);background-position:55% 20%;padding:160px 0 48px;min-height:0}.hero h1{font-size:2rem}section{padding:64px 0}.feature{grid-template-columns:1fr;padding:24px;gap:24px}.feature .photo{max-width:280px}.feature h3{font-size:1.6rem}}
-@media (max-width:480px){.wrap{padding:0 16px}.brand .mark{display:none}.langs button{padding:4px 8px}.menu-btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.menu-btn{padding:0 12px}}
+@media (max-width:820px){.hero{--shade:linear-gradient(180deg,rgba(7,40,22,.55) 0%,rgba(7,40,22,.85) 55%,rgba(7,40,22,.95) 100%);background-image:var(--shade),url(assets/hero-crowd-768.jpg);background-position:55% 20%;padding:160px 0 48px;min-height:0}.hero h1{font-size:2rem}section{padding:64px 0}.feature{grid-template-columns:200px 1fr;padding:24px;gap:28px}.feature h3{font-size:1.6rem}}
+@media (max-width:600px){
+  .feature{grid-template-columns:1fr;gap:20px}
+  .feature .photo{max-width:240px}
+  .feature .photo.placeholder{max-width:none;aspect-ratio:16/9;padding:7% 26%}
+  .feature blockquote{font-size:1.05rem}
+}
+@media (max-width:560px){
+  header .wrap{padding-top:8px;padding-bottom:8px;gap:8px 12px}
+  .menu-btn{order:1}
+  .langs{order:2;width:100%;padding:2px}
+  .langs button{flex:1 1 0;padding:4px 6px}
+  nav{order:3}
+  nav ul{margin-top:0}
+  section[id]{scroll-margin-top:124px}
+  .mla-tools input{width:100%}
+  .mla-tools>div{flex:1 1 100%}
+  form button,.more{width:100%}
+  .mlas{gap:6px}
+  .mlas li{padding:10px 14px}
+}
+@media (max-width:480px){.wrap{padding:0 16px}.brand .mark{display:none}.brand small{display:none}.menu-btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.menu-btn{padding:0 12px}.hero{padding:120px 0 40px}.hero h1{font-size:1.875rem;line-height:1.2}section{padding:56px 0}.stat{padding:20px}}
 </style>
 </head>
 <body>
@@ -331,8 +355,8 @@ form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none
   <p class="lead" data-i="joinLead"></p>
   <div class="contact-box">
     <form id="joinForm">
-      <label for="n" data-i="fName"></label><input id="n" name="name" required>
-      <label for="p" data-i="fPhone"></label><input id="p" name="phone" type="tel" required>
+      <label for="n" data-i="fName"></label><input id="n" name="name" autocomplete="name" required>
+      <label for="p" data-i="fPhone"></label><input id="p" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
       <label for="d" data-i="fDistrict"></label><select id="d" name="district" required></select>
       <label for="m" data-i="fMsg"></label><textarea id="m" name="message" rows="3"></textarea>
       <label class="consent" for="c"><input id="c" name="consent" type="checkbox" required><span data-i="fConsent"></span></label>
@@ -358,7 +382,7 @@ form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none
       <h3 data-i="centralOffice"></h3>
       <p>7, Jantar Mantar Road, New Delhi 110001</p>
       <ul class="lines">
-        <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>011-23368804 / 011-23368833</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span><a href="tel:+911123368804">011-23368804</a> / <a href="tel:+911123368833">011-23368833</a></span></li>
         <li><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:jducentraloffice@gmail.com">jducentraloffice@gmail.com</a></li>
       </ul>
     </div>
