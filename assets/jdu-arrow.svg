@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 42" role="img" aria-label="Arrow, the election symbol of Janata Dal (United)">
+<defs><clipPath id="f"><path d="M179.0 3H236.6L225.6 20.5L236.6 37.6H179.0Z"/></clipPath></defs>
+<g fill="none" stroke="#111" stroke-linecap="butt">
+<path d="M37.6 15V1.6L4 20.5L37.6 39.4V26" stroke-width="3.2" stroke-linejoin="miter" stroke-miterlimit="8"/>
+<path d="M36 15H180.0M36 26.8H180.0" stroke-width="2.8"/>
+<path d="M6 20.5H180.0" stroke-width="2.2"/>
+</g>
+<path d="M179.0 3H236.6L225.6 20.5L236.6 37.6H179.0Z" fill="#111"/>
+<g clip-path="url(#f)" stroke="#fff" stroke-width="1.7" fill="none">
+<path d="M181.2 19.3L192.4 5.7 M190.4 19.3L201.6 5.7 M199.6 19.3L210.8 5.7 M208.8 19.3L220.0 5.7 M218.0 19.3L229.2 5.7 M181.2 21.7L192.4 35.3 M190.4 21.7L201.6 35.3 M199.6 21.7L210.8 35.3 M208.8 21.7L220.0 35.3 M218.0 21.7L229.2 35.3"/>
+</g>
+</svg>
