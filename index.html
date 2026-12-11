@@ -77,6 +77,8 @@ h2{color:var(--ink);font-size:1.75rem;font-weight:600;line-height:1.25;margin:0 
 .timeline b{display:block;color:var(--ink);font-weight:600}
 .timeline span{color:var(--ink-2)}
 .empty{color:var(--muted)}
+.sub{font-size:1.25rem;font-weight:600;color:var(--ink);margin:0 0 16px}
+.source{margin:16px 0 0 32px;font-size:.875rem;color:var(--muted)}
 .contact-box{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
 .lines{list-style:none;margin:12px 0 0;padding:0}
 .lines li{display:flex;gap:8px;align-items:center;color:var(--ink-2);margin-top:4px}
@@ -174,11 +176,14 @@ footer p{margin:0 0 8px}
 <section id="about" class="alt"><div class="wrap">
   <h2 data-i="aboutHeading"></h2>
   <p class="lead" data-i="aboutLead"></p>
+  <h3 class="sub" id="history" data-i="historyHeading"></h3>
   <ul class="timeline">
-    <li class="reveal"><div><b>2003</b><span data-i="t2003"></span></div></li>
+    <li class="reveal"><div><b data-i="t2003H"></b><span data-i="t2003"></span></div></li>
     <li class="reveal"><div><b data-i="tGrowthH"></b><span data-i="tGrowth"></span></div></li>
+    <li class="reveal"><div><b data-i="t2005H"></b><span data-i="t2005"></span></div></li>
     <li class="reveal"><div><b data-i="tAssamH"></b><span data-i="tAssam"></span></div></li>
   </ul>
+  <p class="source"><span data-i="sourceLabel"></span> <a href="https://jdu.org.in/history-of-party/">jdu.org.in</a></p>
 </div></section>
 
 <section id="vision"><div class="wrap">
@@ -263,9 +268,11 @@ heroTitle:"Development with justice, for every person in Assam",heroText:"Janata
 btnJoin:"Join the party",btnContact:"Contact us",
 leaderHeading:"Our leader in Assam",leaderLead:"Leading JD(U)'s work across Assam",leaderRole:"State President, JD(U) Assam",
 nkName:"Shri Nitish Kumar",nkRole:"National President, Janata Dal (United)",
+historyHeading:"History of the party",sourceLabel:"Source:",
 aboutHeading:"About JD(U)",aboutLead:"Janata Dal (United) was founded on 30 October 2003 on the principles of development with social justice and secularism. As a carrier of socialist thought, the party works for the upliftment of the last person in society.",
-t2003:"Formed by the merger of Janata Dal, Lok Shakti and the Samata Party. Janata Dal's arrow symbol and the Samata Party's green and white flag together became JD(U)'s identity.",
-tGrowthH:"Growth",tGrowth:"The people of Bihar, Jharkhand, Manipur, Nagaland and Arunachal Pradesh have placed their trust in JD(U). The party is recognised as a state party in Bihar, Arunachal Pradesh and Manipur.",
+t2003H:"2003: Formation",t2003:"Janata Dal (United) was formed by the merger of the Janata Dal, Lok Shakti and the Samata Party. On 30 October 2003 the Samata Party, led by the late George Fernandes and Shri Nitish Kumar, merged with the Janata Dal. The merged party was named Janata Dal (United), and the Janata Dal's arrow symbol together with the Samata Party's green and white flag became its election symbol.",
+tGrowthH:"Expansion",tGrowth:"As a carrier of socialist thought, working to uplift the last person in society, JD(U) has grown steadily. In a short time it built a strong presence in Bihar and in other states. The people of Bihar, Jharkhand, Manipur, Nagaland and Arunachal Pradesh have placed their trust in JD(U) for inclusive development. Last year 75 lakh people across the country took JD(U) membership, pledging to strengthen and spread socialist thought.",
+t2005H:"Since 2005",t2005:"JD(U) has been in government in Bihar continuously since 2005. The party has also played an active role in national politics, holding charge of various ministries at the Centre and contributing to the country's development.",
 tAssamH:"Assam",tAssam:"The Assam Pradesh unit works from its office in Tezpur, Sonitpur.",
 visionHeading:"Our vision for Assam",visionLead:"The principles JD(U) has put into practice, applied to Assam's needs.",
 v1h:"Social justice",v1:"Bringing backward, extremely backward, Dalit and poor families of every community into the mainstream of development.",
@@ -285,9 +292,11 @@ heroTitle:"न्याय के साथ विकास, असम के �
 btnJoin:"पार्टी से जुड़ें",btnContact:"संपर्क करें",
 leaderHeading:"असम में हमारे नेता",leaderLead:"पूरे असम में जदयू के कार्य का नेतृत्व।",leaderRole:"प्रदेश अध्यक्ष, जदयू असम",
 nkName:"श्री नीतीश कुमार",nkRole:"राष्ट्रीय अध्यक्ष, जनता दल (यूनाइटेड)",
+historyHeading:"पार्टी का इतिहास",sourceLabel:"स्रोत:",
 aboutHeading:"जदयू का परिचय",aboutLead:"सामाजिक न्याय के साथ विकास और धर्मनिरपेक्षता के सिद्धांत को लेकर जनता दल (यूनाइटेड) की स्थापना 30 अक्टूबर 2003 को हुई। समाजवादी विचारधारा के वाहक के रूप में पार्टी समाज के अंतिम व्यक्ति के उत्थान के लिए काम करती है।",
-t2003:"जनता दल, लोक शक्ति और समता पार्टी के विलय से गठन। जनता दल का तीर चिह्न और समता पार्टी का हरा-सफ़ेद झंडा मिलकर जदयू की पहचान बने।",
-tGrowthH:"विस्तार",tGrowth:"बिहार, झारखंड, मणिपुर, नागालैंड और अरुणाचल प्रदेश की जनता ने जदयू पर भरोसा जताया है। पार्टी बिहार, अरुणाचल प्रदेश और मणिपुर में राज्यस्तरीय पार्टी के रूप में मान्यता प्राप्त है।",
+t2003H:"2003: गठन",t2003:"जनता दल (यूनाइटेड) का गठन जनता दल , लोक शक्ति और समता पार्टी के विलय के साथ हुआ था। 30 अक्टूबर 2003 को स्व. जॉर्ज फर्नांडीस और श्री नीतीश कुमार के नेतृत्व वाली समता पार्टी का जनता दल में विलय हो गया । विलय की गई इकाई को जनता दल (यूनाइटेड) कहा गया, जिसमें जनता दल का तीर चिन्ह और समता पार्टी का हरा और सफेद झंडा मिलकर जनता दल (यूनाइटेड) का चुनाव चिन्ह बना।",
+tGrowthH:"विस्तार",tGrowth:"समाजवादी विचारधारा के वाहक के रूप में समाज के अंतिम व्यक्ति का उत्थान सुनिश्चित करते हुए जदयू का निरंतर प्रसार होता गया। अल्प अवधि में जदयू ने बिहार सहित अन्य राज्यों में भी अपनी मजबूत उपस्थिति दर्ज करवायी। बिहार, झारखंड, मणिपुर, नागालैंड, अरुणाचल प्रदेश की जनता ने जदयू को लेकर समावेशी विकास के लिए अपना भरोसा व्यक्त किया। पिछले वर्ष देश के 75 लाख लोगों ने जदयू की सदस्यता लेकर समाजवादी विचारधारा की मजबूती और विस्तार के लिए संकल्पित हुए।",
+t2005H:"2005 से",t2005:"जदयू बिहार में 2005 से लगातार सरकार के रूप में प्रतिनिधित्व कर रही है। जिसके साथ ही पार्टी ने राष्ट्रीय राजनीति में अपनी सक्रिय भूमिका निभाते हुए केंद्र के विभिन्न विभागों की जिम्मेदारी का निर्वहन कर देश के विकास में अपना योगदान दिया।",
 tAssamH:"असम",tAssam:"असम प्रदेश इकाई शोणितपुर के तेजपुर स्थित कार्यालय से कार्य करती है।",
 visionHeading:"असम के लिए हमारा विज़न",visionLead:"जदयू द्वारा लागू किए गए सिद्धांत, असम की ज़रूरतों के अनुसार।",
 v1h:"सामाजिक न्याय",v1:"पिछड़े, अति पिछड़े, दलित और हर समुदाय के गरीब परिवारों को विकास की मुख्यधारा से जोड़ना।",
@@ -307,9 +316,11 @@ heroTitle:"ন্যায়ৰ সৈতে উন্নয়ন, অসম�
 btnJoin:"দলত যোগদান কৰক",btnContact:"যোগাযোগ কৰক",
 leaderHeading:"অসমত আমাৰ নেতা",leaderLead:"সমগ্ৰ অসমত জনতা দল (সংযুক্ত)ৰ কামৰ নেতৃত্ব।",leaderRole:"প্ৰদেশ সভাপতি, জনতা দল (সংযুক্ত) অসম",
 nkName:"শ্ৰী নীতীশ কুমাৰ",nkRole:"ৰাষ্ট্ৰীয় সভাপতি, জনতা দল (সংযুক্ত)",
+historyHeading:"দলৰ ইতিহাস",sourceLabel:"উৎস:",
 aboutHeading:"জনতা দল (সংযুক্ত)ৰ বিষয়ে",aboutLead:"সামাজিক ন্যায়ৰ সৈতে উন্নয়ন আৰু ধৰ্মনিৰপেক্ষতাৰ নীতিৰে ২০০৩ চনৰ ৩০ অক্টোবৰত জনতা দল (সংযুক্ত) প্ৰতিষ্ঠা হয়। সমাজবাদী চিন্তাধাৰাৰ বাহক হিচাপে দলটোৱে সমাজৰ শেষ ব্যক্তিজনৰ উন্নতিৰ বাবে কাম কৰে।",
-t2003:"জনতা দল, লোক শক্তি আৰু সমতা পাৰ্টিৰ একত্ৰীকৰণত গঠন। জনতা দলৰ কাঁড় চিহ্ন আৰু সমতা পাৰ্টিৰ সেউজীয়া-বগা পতাকা মিলি দলটোৰ পৰিচয় হ'ল।",
-tGrowthH:"বিস্তাৰ",tGrowth:"বিহাৰ, ঝাৰখণ্ড, মণিপুৰ, নাগালেণ্ড আৰু অৰুণাচল প্ৰদেশৰ জনসাধাৰণে দলটোৰ ওপৰত আস্থা প্ৰকাশ কৰিছে। বিহাৰ, অৰুণাচল প্ৰদেশ আৰু মণিপুৰত দলটো ৰাজ্যিক দল হিচাপে স্বীকৃত।",
+t2003H:"২০০৩: গঠন",t2003:"জনতা দল, লোক শক্তি আৰু সমতা পাৰ্টিৰ একত্ৰীকৰণৰ জৰিয়তে জনতা দল (সংযুক্ত) গঠন হৈছিল। ২০০৩ চনৰ ৩০ অক্টোবৰত প্ৰয়াত জৰ্জ ফাৰ্নাণ্ডেজ আৰু শ্ৰী নীতীশ কুমাৰৰ নেতৃত্বাধীন সমতা পাৰ্টি জনতা দলৰ সৈতে একত্ৰিত হয়। একত্ৰিত দলটোৰ নাম জনতা দল (সংযুক্ত) ৰখা হয়, আৰু জনতা দলৰ কাঁড় চিহ্ন আৰু সমতা পাৰ্টিৰ সেউজীয়া-বগা পতাকা মিলি দলটোৰ নিৰ্বাচনী চিহ্ন হয়।",
+tGrowthH:"বিস্তাৰ",tGrowth:"সমাজবাদী চিন্তাধাৰাৰ বাহক হিচাপে সমাজৰ শেষ ব্যক্তিজনৰ উন্নতি নিশ্চিত কৰি জনতা দল (সংযুক্ত)ৰ নিৰন্তৰ বিস্তাৰ ঘটি আহিছে। কম সময়ৰ ভিতৰতে দলটোৱে বিহাৰৰ লগতে অন্যান্য ৰাজ্যতো শক্তিশালী উপস্থিতি গঢ়ি তোলে। বিহাৰ, ঝাৰখণ্ড, মণিপুৰ, নাগালেণ্ড আৰু অৰুণাচল প্ৰদেশৰ জনসাধাৰণে সৰ্বাংগীণ উন্নয়নৰ বাবে দলটোৰ ওপৰত আস্থা প্ৰকাশ কৰিছে। যোৱা বছৰ দেশৰ ৭৫ লাখ লোকে দলটোৰ সদস্যপদ লৈ সমাজবাদী চিন্তাধাৰাক শক্তিশালী আৰু বিস্তাৰিত কৰাৰ সংকল্প লৈছে।",
+t2005H:"২০০৫ চনৰ পৰা",t2005:"২০০৫ চনৰ পৰা জনতা দল (সংযুক্ত) বিহাৰত অবিৰতভাৱে চৰকাৰত আছে। ইয়াৰ লগতে দলটোৱে ৰাষ্ট্ৰীয় ৰাজনীতিত সক্ৰিয় ভূমিকা পালন কৰি কেন্দ্ৰৰ বিভিন্ন বিভাগৰ দায়িত্ব বহন কৰিছে আৰু দেশৰ উন্নয়নত অৰিহণা যোগাইছে।",
 tAssamH:"অসম",tAssam:"অসম প্ৰদেশ শাখাই শোণিতপুৰৰ তেজপুৰত থকা কাৰ্যালয়ৰ পৰা কাম কৰে।",
 visionHeading:"অসমৰ বাবে আমাৰ লক্ষ্য",visionLead:"দলটোৱে কাৰ্যকৰী কৰা নীতিসমূহ, অসমৰ প্ৰয়োজন অনুসৰি।",
 v1h:"সামাজিক ন্যায়",v1:"পিছপৰা, অতি পিছপৰা, দলিত আৰু সকলো সম্প্ৰদায়ৰ দুখীয়া পৰিয়ালক উন্নয়নৰ মূলসুঁতিলৈ অনা।",
