@@ -25,4 +25,4 @@ All page text is in the `T` object in `index.html`, with one entry per language 
 - Native-speaker review of the Hindi and Assamese text
 
 ## Sources
-General party text (history, about, national president's profile), the rally photo and the national president's photo come from jdu.org.in. Assam contact details come from the Assam unit's letterhead.
+General party text (history, about, national president's profile), and the photos of the national president come from jdu.org.in. Assam contact details come from the Assam unit's letterhead.

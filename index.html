@@ -7,7 +7,8 @@
 <meta name="description" content="Janata Dal (United), Assam Pradesh. Development with justice for every person in Assam.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/rally.jpg">
+<link rel="preload" as="image" href="assets/nitish-waving-855.jpg" imagesrcset="assets/nitish-waving-480.jpg 480w, assets/nitish-waving-855.jpg 855w" imagesizes="(max-width:820px) 90vw, 420px">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Polished with unslop by Damir Sokolovsky (github.com/heydamir/unslop, CC BY 4.0) */
@@ -30,7 +31,7 @@ header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);posi
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
 .brand:hover{color:var(--ink)}
-.brand svg{width:56px;height:24px;flex:none}
+.brand .mark{height:20px;width:auto;flex:none}
 .brand b{display:block;color:var(--ink);font-size:1.05rem;font-weight:600;line-height:1.25}
 .brand small{display:block;font-size:.85rem;color:var(--muted);line-height:1.4}
 nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0;flex-wrap:wrap}
@@ -40,7 +41,11 @@ nav a:hover{color:var(--green)}
 .langs button{border:0;background:transparent;color:var(--ink-2);padding:4px 12px;border-radius:4px;font-weight:500;cursor:pointer;font-family:inherit;font-size:.875rem;transition:background-color .15s var(--ease),color .15s var(--ease)}
 .langs button:hover{color:var(--ink)}
 .langs button[aria-pressed="true"]{background:var(--green);color:#fff}
-.hero{background:linear-gradient(90deg,rgba(7,46,24,.9) 0%,rgba(7,46,24,.72) 45%,rgba(7,46,24,.2) 100%),url(assets/rally.jpg) center/cover;color:#fff;padding:96px 0}
+.hero{background:#0a3a20;color:#fff;padding:64px 0}
+.hero .wrap{display:grid;grid-template-columns:1fr 400px;gap:48px;align-items:center}
+.hero figure{margin:0}
+.hero figure img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:var(--r-panel)}
+.hero figcaption{margin-top:8px;font-size:.8125rem;color:rgba(255,255,255,.7)}
 .hero h1{font-size:2.5rem;font-weight:600;margin:0 0 16px;line-height:1.2;max-width:15em;letter-spacing:-.01em}
 .hero p{font-size:1.125rem;line-height:1.6;max-width:36rem;margin:0 0 32px;color:rgba(255,255,255,.86)}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
@@ -109,8 +114,8 @@ footer p{margin:0 0 8px}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
-@media (max-width:820px){nav ul{display:none}.hero{padding:64px 0}.hero h1{font-size:2rem}section{padding:64px 0}.feature{grid-template-columns:1fr;padding:24px;gap:24px}.feature .photo{max-width:280px}.feature h3{font-size:1.6rem}}
-@media (max-width:480px){.wrap{padding:0 16px}.brand svg{display:none}.langs button{padding:4px 8px}}
+@media (max-width:820px){nav ul{display:none}.hero{padding:48px 0}.hero .wrap{grid-template-columns:1fr;gap:32px}.hero figure{max-width:360px}.hero figure img{aspect-ratio:1/1;object-position:50% 10%}.hero h1{font-size:2rem}section{padding:64px 0}.feature{grid-template-columns:1fr;padding:24px;gap:24px}.feature .photo{max-width:280px}.feature h3{font-size:1.6rem}}
+@media (max-width:480px){.wrap{padding:0 16px}.brand .mark{display:none}.langs button{padding:4px 8px}}
 </style>
 </head>
 <body>
@@ -123,7 +128,7 @@ footer p{margin:0 0 8px}
 
 <header><div class="wrap">
   <a class="brand" href="#top" aria-label="Janata Dal (United), Assam">
-    <svg viewBox="0 0 64 28" aria-hidden="true"><g fill="none" stroke="#0b7a3b" stroke-width="2" stroke-linejoin="round"><path d="M2 14h58"/><path d="M14 4 2 14l12 10"/><path d="M46 6l6 8-6 8M52 6l6 8-6 8M40 6l6 8-6 8"/></g></svg>
+    <img class="mark" src="assets/jdu-arrow.png" alt="" width="96" height="20">
     <span><b data-i="brand"></b><small data-i="brandSub"></small></span>
   </a>
   <nav><ul>
@@ -144,12 +149,18 @@ footer p{margin:0 0 8px}
 <span id="content"></span>
 
 <div class="hero"><div class="wrap">
-  <h1 data-i="heroTitle"></h1>
-  <p data-i="heroText"></p>
-  <div class="actions">
-    <a class="btn" href="#join" data-i="btnJoin"></a>
-    <a class="btn ghost" href="#contact" data-i="btnContact"></a>
+  <div>
+    <h1 data-i="heroTitle"></h1>
+    <p data-i="heroText"></p>
+    <div class="actions">
+      <a class="btn" href="#join" data-i="btnJoin"></a>
+      <a class="btn ghost" href="#contact" data-i="btnContact"></a>
+    </div>
   </div>
+  <figure>
+    <img src="assets/nitish-waving-855.jpg" srcset="assets/nitish-waving-480.jpg 480w, assets/nitish-waving-855.jpg 855w" sizes="(max-width:820px) 90vw, 400px" width="855" height="1023" alt="Shri Nitish Kumar" fetchpriority="high">
+    <figcaption data-i="heroCaption"></figcaption>
+  </figure>
 </div></div>
 
 <!-- ============ ASSAM LEADER ============
@@ -262,7 +273,7 @@ const LEADER = {
 };
 
 const T = {
-en:{skip:"Skip to content",brand:"Janata Dal (United), Assam",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
+en:{heroCaption:"Shri Nitish Kumar, National President",skip:"Skip to content",brand:"Janata Dal (United), Assam",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
 navLeader:"Our Leader",navAbout:"About",navVision:"Vision",navNews:"News",navContact:"Contact",
 heroTitle:"Development with justice, for every person in Assam",heroText:"Janata Dal (United) stands for social justice, secularism and inclusive growth. The Assam Pradesh unit carries that commitment to every district of the state.",
 btnJoin:"Join the party",btnContact:"Contact us",
@@ -286,7 +297,7 @@ howH:"How it works",how:"The form opens your email app with your details address
 contactHeading:"Contact",assamOffice:"Assam Pradesh office",centralOffice:"Central office",
 addrFull:"Gonesh Ghat, Near DC Office, Tezpur, Dist. Sonitpur 784001, Assam",follow:"Follow JD(U)",national:"National website"},
 
-hi:{skip:"मुख्य सामग्री पर जाएँ",brand:"जनता दल (यूनाइटेड), असम",brandSub:"असम प्रदेश",addrShort:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, शोणितपुर 784001",
+hi:{heroCaption:"श्री नीतीश कुमार, राष्ट्रीय अध्यक्ष",skip:"मुख्य सामग्री पर जाएँ",brand:"जनता दल (यूनाइटेड), असम",brandSub:"असम प्रदेश",addrShort:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, शोणितपुर 784001",
 navLeader:"हमारे नेता",navAbout:"परिचय",navVision:"विज़न",navNews:"समाचार",navContact:"संपर्क",
 heroTitle:"न्याय के साथ विकास, असम के हर व्यक्ति के लिए",heroText:"जनता दल (यूनाइटेड) सामाजिक न्याय, धर्मनिरपेक्षता और समावेशी विकास के लिए प्रतिबद्ध है। असम प्रदेश इकाई इस संकल्प को राज्य के हर ज़िले तक ले जा रही है।",
 btnJoin:"पार्टी से जुड़ें",btnContact:"संपर्क करें",
@@ -310,7 +321,7 @@ howH:"यह कैसे काम करता है",how:"फ़ॉर्म
 contactHeading:"संपर्क",assamOffice:"असम प्रदेश कार्यालय",centralOffice:"केंद्रीय कार्यालय",
 addrFull:"गणेश घाट, डीसी कार्यालय के पास, तेजपुर, ज़िला शोणितपुर 784001, असम",follow:"जदयू को फ़ॉलो करें",national:"राष्ट्रीय वेबसाइट"},
 
-as:{skip:"মূল বিষয়বস্তুলৈ যাওক",brand:"জনতা দল (সংযুক্ত), অসম",brandSub:"অসম প্ৰদেশ",addrShort:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, শোণিতপুৰ ৭৮৪০০১",
+as:{heroCaption:"শ্ৰী নীতীশ কুমাৰ, ৰাষ্ট্ৰীয় সভাপতি",skip:"মূল বিষয়বস্তুলৈ যাওক",brand:"জনতা দল (সংযুক্ত), অসম",brandSub:"অসম প্ৰদেশ",addrShort:"গণেশ ঘাট, জিলা উপায়ুক্তৰ কাৰ্যালয়ৰ ওচৰত, তেজপুৰ, শোণিতপুৰ ৭৮৪০০১",
 navLeader:"আমাৰ নেতা",navAbout:"আমাৰ বিষয়ে",navVision:"লক্ষ্য",navNews:"বাতৰি",navContact:"যোগাযোগ",
 heroTitle:"ন্যায়ৰ সৈতে উন্নয়ন, অসমৰ প্ৰতিজন লোকৰ বাবে",heroText:"জনতা দল (সংযুক্ত) সামাজিক ন্যায়, ধৰ্মনিৰপেক্ষতা আৰু সৰ্বাংগীণ উন্নয়নৰ বাবে থিয় দিয়ে। অসম প্ৰদেশ শাখাই এই প্ৰতিশ্ৰুতি ৰাজ্যৰ প্ৰতিখন জিলালৈ লৈ যায়।",
 btnJoin:"দলত যোগদান কৰক",btnContact:"যোগাযোগ কৰক",
