@@ -47,13 +47,13 @@ a:hover{color:var(--green-dark)}
 :focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:4px}
 .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 .ico{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
-header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:10}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;color:var(--ink)}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:44px;text-decoration:none;color:var(--ink)}
 .brand:hover{color:var(--ink)}
-.brand .mark{width:80px;height:auto;flex:none}
-.brand b{display:block;color:var(--ink);font-size:1.05rem;font-weight:600;line-height:1.25}
-.brand small{display:block;font-size:.85rem;color:var(--muted);line-height:1.4}
+.brand .mark{width:72px;height:auto;flex:none}
+.brand b{display:block;font-family:Georgia,"Times New Roman","Noto Sans Devanagari","Noto Sans Bengali",serif;color:var(--green);font-size:1.15rem;font-weight:700;line-height:1.2;letter-spacing:.01em}
+.brand small{display:none}
 nav ul{list-style:none;display:flex;gap:24px;margin:0;padding:0;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--ink-2);font-weight:500;font-size:.95rem}
 nav a:hover{color:var(--green)}
@@ -194,19 +194,21 @@ form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none
 }
 @media (max-width:560px){
   header .wrap{padding-top:8px;padding-bottom:8px;gap:8px 12px}
-  .menu-btn{order:1}
-  .langs{order:2;width:100%;padding:2px}
-  .langs button{flex:1 1 0;padding:4px 6px}
-  nav{order:3}
+  .menu-btn{order:3}
+  nav{order:4}
+  .brand{flex:1 1 0;min-width:0}
+  .langs{order:2;width:auto;padding:2px;gap:2px}
+  .langs button{min-width:40px;min-height:40px;padding:0;font-size:0}
+  .langs button::after{content:attr(data-short);font-size:.95rem;font-weight:600}
   nav ul{margin-top:0}
-  section[id]{scroll-margin-top:124px}
+  section[id]{scroll-margin-top:100px}
   .mla-tools input{width:100%}
   .mla-tools>div{flex:1 1 100%}
   form button,.more{width:100%}
   .mlas{gap:6px}
   .mlas li{padding:10px 14px}
 }
-@media (max-width:480px){.wrap{padding:0 16px}.brand{gap:8px}.brand .mark{width:52px}.brand b{font-size:1rem}.brand small{display:none}.menu-btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.menu-btn{padding:0 12px}.hero{padding:120px 0 40px}.hero h1{font-size:1.875rem;line-height:1.2}section{padding:56px 0}.stat{padding:20px}}
+@media (max-width:480px){.wrap{padding:0 16px}.brand .mark{width:56px}.brand b{font-size:.95rem}.menu-btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.menu-btn{padding:0 12px}.hero{padding:120px 0 40px}.hero h1{font-size:1.875rem;line-height:1.2}section{padding:56px 0}.stat{padding:20px}}
 </style>
 </head>
 <body>
@@ -233,9 +235,9 @@ form .consent input{width:20px;height:20px;min-height:0;margin:2px 0 0;flex:none
     <li><a href="#contact" data-i="navContact"></a></li>
   </ul></nav>
   <div class="langs" role="group" aria-label="Language">
-    <button type="button" data-lang="en">English</button>
-    <button type="button" data-lang="hi">हिन्दी</button>
-    <button type="button" data-lang="as">অসমীয়া</button>
+    <button type="button" data-lang="en" data-short="EN" aria-label="English" lang="en">English</button>
+    <button type="button" data-lang="hi" data-short="हि" aria-label="हिन्दी" lang="hi">हिन्दी</button>
+    <button type="button" data-lang="as" data-short="অ" aria-label="অসমীয়া" lang="as">অসমীয়া</button>
   </div>
 </div></header>
 
@@ -424,7 +426,7 @@ sBiharK:"Ministers in the Government of Bihar",sBiharD:"JD(U) has 15 of the 35 m
 asOf:"as of",srcMla:"Bihar Vidhan Sabha, party position",srcMp:"jdu.org.in; Election Commission of India",srcUnion:"PM India, Council of Ministers",srcBihar:"All India Radio News",
 mlaHeading:"Our MLAs in Bihar",mlaLead:"All 85 JD(U) members of the Bihar Vidhan Sabha, by constituency. 10 of them are women.",mlaSearch:"Search by name or constituency",mlaShowAll:"Show all 85 MLAs",mlaShowLess:"Show fewer",mlaNone:"No MLA matches your search.",mlaShown:"Showing {n} of 85",mlaNo:"Constituency",mlaAsOf:"list as of 14 October 2026",
 fSelect:"Select your district",fConsent:"I agree that JD(U) Assam may use my name, mobile number and district to contact me about membership.",fPrivacy:"Your details are sent by email to the Assam office and used only for membership. To have them removed, write to jduasom@gmail.com.",
-skip:"Skip to content",brand:"Janata Dal (United), Assam",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
+skip:"Skip to content",brand:"JANATA DAL (United), ASSAM",brandSub:"Assam Pradesh",addrShort:"Gonesh Ghat, Near DC Office, Tezpur, Sonitpur 784001",
 navLeader:"Our Leader",navAbout:"About",navVision:"Vision",navNews:"News",navContact:"Contact",
 heroTitle:"Development with justice, for every person in Assam",heroText:"Janata Dal (United) stands for social justice, secularism and inclusive growth. The Assam Pradesh unit carries that commitment to every district of the state.",
 leaderHeading:"Our leader in Assam",leaderLead:"Leading JD(U)'s work across Assam",leaderRole:"State President, JD(U) Assam",
@@ -590,6 +592,8 @@ function setLang(l){
   const hasName=!!LEADER.name[l];
   const roleEl=document.querySelector("#leader .role");
   roleEl.hidden=!hasName;
+  document.getElementById("leader").hidden=!hasName;
+  document.querySelector('nav a[href="#leader"]').parentElement.hidden=!hasName;
   document.getElementById("leaderName").textContent=hasName?LEADER.name[l]:t.leaderRole;
   document.getElementById("leaderPlace").textContent=LEADER.place[l];
   document.getElementById("leaderQuote").textContent="“"+LEADER.quote[l]+"”";
